@@ -1,0 +1,715 @@
+word,reading,romaji,meaning_en,theme,meaning_fr,meaning_es,meaning_pt,meaning_zh,meaning_ko
+はい,はい,hai,yes,greetings_social,oui,sí,sim,是的,네
+いいえ,いいえ,iie,no,greetings_social,non,no,não,不,아니요
+どうも,どうも,dōmo,thanks,greetings_social,merci,gracias,obrigado,谢谢,고마워요
+私,わたし,watashi,"I, me",core_grammar,"je, moi",yo,eu,我,"나, 저"
+あなた,あなた,anata,you,core_grammar,"tu, toi","tú, usted",você,你,"너, 당신"
+～さん,さん,-san,"(polite name suffix: Mr., Ms.)",greetings_social,"(suffixe de politesse : M., Mme)","(sufijo de cortesía: Sr., Sra.)","(sufixo de cortesia: Sr., Sra.)",（接在人名后的敬称）,"(이름 뒤에 붙이는 존칭, 씨)"
+名前,なまえ,namae,name,greetings_social,nom,nombre,nome,名字,이름
+何,なに,nani,what,core_grammar,quoi,qué,o que,什么,무엇
+これ,これ,kore,this (one),core_grammar,"ceci, ça",esto,isto,这个,이것
+それ,それ,sore,"that (one, near you)",core_grammar,ça (près de toi),eso,isso,那个,그것
+あれ,あれ,are,"that (one, over there)",core_grammar,ça (là-bas),aquello,aquilo,那个（远处）,저것
+どれ,どれ,dore,which one,core_grammar,lequel,cuál,qual,哪个,어느 것
+そう,そう,sō,"so, like that",talking_thinking,"ainsi, comme ça",así,assim,那样,그렇게
+違う,ちがう,chigau,to be different; to be wrong,talking_thinking,être différent; être faux,ser diferente; estar equivocado,ser diferente; estar errado,不同; 不对,다르다; 틀리다
+分かる,わかる,wakaru,to understand,talking_thinking,comprendre,entender,entender,明白,"알다, 이해하다"
+ください,ください,kudasai,please (give me / do),greetings_social,s'il te plaît (donne / fais),por favor (dame / haz),por favor (me dê / faça),请（给我／做…）,주세요
+どうぞ,どうぞ,dōzo,please (go ahead),greetings_social,je t'en prie (vas-y),"adelante, por favor",por favor (fique à vontade),请,어서 (…하세요)
+ある,ある,aru,"to be, to exist (things)",core_grammar,"y avoir, se trouver (objets)","haber, estar (objetos)","haver, ter (objetos)",有，在（物品）,있다 (사물)
+ない,ない,nai,there isn't; to not have,core_grammar,il n'y a pas; ne pas avoir,no hay; no tener,não há; não ter,没有,없다
+いる,いる,iru,"to be, to exist (living things)",core_grammar,"être, se trouver (êtres vivants)","estar, haber (seres vivos)","estar, haver (seres vivos)",有，在（人或动物）,있다 (사람·동물)
+ここ,ここ,koko,here,core_grammar,ici,aquí,aqui,这里,여기
+そこ,そこ,soko,there (near you),core_grammar,là (près de toi),ahí,aí,那里,거기
+あそこ,あそこ,asoko,over there,core_grammar,là-bas,allá,lá,那里（远处）,저기
+どこ,どこ,doko,where,core_grammar,où,dónde,onde,哪里,어디
+トイレ,トイレ,toire,"toilet, restroom",city_places,toilettes,baño,banheiro,厕所,화장실
+行く,いく,iku,to go,everyday_actions,aller,ir,ir,去,가다
+来る,くる,kuru,to come,everyday_actions,venir,venir,vir,来,오다
+帰る,かえる,kaeru,"to go home, to return",everyday_actions,rentrer,volver (a casa),voltar (para casa),回去，回家,돌아가다
+一,いち,ichi,one,numbers_amounts,un,uno,um,一,일
+二,に,ni,two,numbers_amounts,deux,dos,dois,二,이
+三,さん,san,three,numbers_amounts,trois,tres,três,三,삼
+四,よん,yon,four,numbers_amounts,quatre,cuatro,quatro,四,사
+五,ご,go,five,numbers_amounts,cinq,cinco,cinco,五,오
+六,ろく,roku,six,numbers_amounts,six,seis,seis,六,육
+七,なな,nana,seven,numbers_amounts,sept,siete,sete,七,칠
+八,はち,hachi,eight,numbers_amounts,huit,ocho,oito,八,팔
+九,きゅう,kyū,nine,numbers_amounts,neuf,nueve,nove,九,구
+十,じゅう,jū,ten,numbers_amounts,dix,diez,dez,十,십
+いくつ,いくつ,ikutsu,how many; how old,numbers_amounts,combien; quel âge,cuántos; cuántos años,quantos; quantos anos,几个; 几岁,몇 개; 몇 살
+いくら,いくら,ikura,how much (price),shopping_money,combien (prix),cuánto (precio),quanto (preço),多少钱,얼마
+お金,おかね,okane,money,shopping_money,argent,dinero,dinheiro,钱,돈
+する,する,suru,to do,everyday_actions,faire,hacer,fazer,做,하다
+食べる,たべる,taberu,to eat,food_dining,manger,comer,comer,吃,먹다
+飲む,のむ,nomu,to drink,food_dining,boire,beber,beber,喝,마시다
+水,みず,mizu,water,food_dining,eau,agua,água,水,물
+おいしい,おいしい,oishii,"delicious, tasty",food_dining,"bon, délicieux","rico, delicioso","gostoso, delicioso",好吃,맛있다
+いい,いい,ii,good,describing,"bon, bien",bueno,bom,好,좋다
+この,この,kono,this (+ noun),core_grammar,"ce, cette","este, esta","este, esta",这（个）,이
+その,その,sono,"that (+ noun, near you)",core_grammar,"ce, cette (près de toi)","ese, esa","esse, essa",那（个）,그
+あの,あの,ano,"that (+ noun, over there)",core_grammar,"ce, cette (là-bas)","aquel, aquella","aquele, aquela",那（远处的）,저
+どの,どの,dono,which (+ noun),core_grammar,"quel, quelle","qué, cuál",qual,哪（个）,어느
+人,ひと,hito,person,people_family,personne,persona,pessoa,人,사람
+誰,だれ,dare,who,core_grammar,qui,quién,quem,谁,누구
+友達,ともだち,tomodachi,friend,greetings_social,ami,amigo,amigo,朋友,친구
+元気,げんき,genki,"well, healthy, lively",greetings_social,"en forme, plein d'énergie","sano, animado","bem-disposto, saudável",健康，有精神,"건강하다, 활기차다"
+大丈夫,だいじょうぶ,daijōbu,"all right, OK",greetings_social,"ça va, sans problème","bien, no pasa nada",tudo bem,没关系，没事,괜찮다
+言う,いう,iu,to say,talking_thinking,dire,decir,dizer,说,말하다
+話す,はなす,hanasu,to speak,talking_thinking,parler,hablar,falar,说,말하다
+～語,ご,-go,(suffix for languages),school_study,(suffixe des langues),(sufijo de idiomas),(sufixo de idiomas),（表示语言的后缀）,(언어를 나타내는 말)
+聞く,きく,kiku,to listen; to ask,talking_thinking,écouter; demander,escuchar; preguntar,ouvir; perguntar,听; 问,듣다; 묻다
+今,いま,ima,now,time_calendar,maintenant,ahora,agora,现在,지금
+いつ,いつ,itsu,when,core_grammar,quand,cuándo,quando,什么时候,언제
+待つ,まつ,matsu,to wait,everyday_actions,attendre,esperar,esperar,等,기다리다
+ちょっと,ちょっと,chotto,a bit,core_grammar,un peu,un poco,um pouco,有点儿,좀
+できる,できる,dekiru,to be able to,core_grammar,savoir faire,saber hacer,saber fazer,会,할 수 있다
+とても,とても,totemo,very,core_grammar,très,muy,muito,很,아주
+本当,ほんとう,hontō,true,talking_thinking,vrai,verdad,verdade,真的,정말
+でも,でも,demo,but,core_grammar,mais,pero,mas,但是,하지만
+どう,どう,dō,how,core_grammar,comment,cómo,como,怎么样,어떻게
+どうして,どうして,dōshite,why,core_grammar,pourquoi,por qué,por que,为什么,왜
+どんな,どんな,donna,what kind of,core_grammar,quel genre de,qué tipo de,que tipo de,什么样的,어떤
+今日,きょう,kyō,today,time_calendar,aujourd'hui,hoy,hoje,今天,오늘
+明日,あした,ashita,tomorrow,time_calendar,demain,mañana,amanhã,明天,내일
+昨日,きのう,kinō,yesterday,time_calendar,hier,ayer,ontem,昨天,어제
+ええ,ええ,ē,yes,greetings_social,oui,sí,sim,是的,네
+好き,すき,suki,to like; favorite (suki na),feelings_character,aimer; préféré (suki na),gustar; favorito (suki na),gostar; favorito (suki na),喜欢; 喜欢的（suki na）,좋아하다; 좋아하는 (suki na)
+見る,みる,miru,to see,everyday_actions,voir,ver,ver,看,보다
+～時,じ,-ji,(suffix for o'clock),time_calendar,(suffixe des heures),(sufijo de la hora),(sufixo das horas),（表示钟点的后缀）,(시각을 나타내는 말)
+半,はん,han,half,time_calendar,demi,medio,meio,半,반
+～分,ふん,-fun,(suffix for minutes),time_calendar,(suffixe des minutes),(sufijo de minutos),(sufixo de minutos),（表示分钟的后缀）,(분을 나타내는 말)
+～円,えん,-en,(suffix for yen),shopping_money,(suffixe du yen),(sufijo de yenes),(sufixo de ienes),（表示日元的后缀）,(엔을 나타내는 말)
+買う,かう,kau,to buy,shopping_money,acheter,comprar,comprar,买,사다
+高い,たかい,takai,expensive; tall,shopping_money,cher; haut,caro; alto,caro; alto,贵; 高,비싸다; 높다
+安い,やすい,yasui,cheap,shopping_money,bon marché,barato,barato,便宜,싸다
+じゃあ,じゃあ,jā,well then,core_grammar,"bon, alors",entonces,então,那么,그럼
+～人,じん,-jin,(suffix for nationality),people_family,(suffixe de nationalité),(sufijo de nacionalidad),(sufixo de nacionalidade),（表示国籍的后缀）,(국적을 나타내는 말)
+学生,がくせい,gakusei,student,school_study,étudiant,estudiante,estudante,学生,학생
+先生,せんせい,sensei,teacher,school_study,professeur,profesor,professor,老师,선생님
+母,はは,haha,(my) mother,people_family,(ma) mère,(mi) madre,(minha) mãe,（我的）母亲,(우리) 어머니
+父,ちち,chichi,(my) father,people_family,(mon) père,(mi) padre,(meu) pai,（我的）父亲,(우리) 아버지
+大きい,おおきい,ōkii,big,describing,grand,grande,grande,大,크다
+小さい,ちいさい,chiisai,small,describing,petit,pequeño,pequeno,小,작다
+駅,えき,eki,station,travel_transport,gare,estación,estação,车站,역
+会う,あう,au,to meet,greetings_social,rencontrer,encontrarse con,encontrar,见面,만나다
+一緒,いっしょ,issho,together,greetings_social,ensemble,juntos,juntos,一起,함께
+朝,あさ,asa,morning,time_calendar,matin,mañana,manhã,早上,아침
+昼,ひる,hiru,noon; daytime,time_calendar,midi; journée,mediodía; día,meio-dia; dia,中午; 白天,정오; 낮
+夜,よる,yoru,night,time_calendar,nuit,noche,noite,晚上,밤
+一人,ひとり,hitori,one person; alone,numbers_amounts,une personne; seul,una persona; solo,uma pessoa; sozinho,一个人; 独自,한 사람; 혼자
+二人,ふたり,futari,two people,numbers_amounts,deux personnes,dos personas,duas pessoas,两个人,두 사람
+～人,にん,-nin,(counter for people),numbers_amounts,(compteur de personnes),(contador de personas),(contador de pessoas),（计算人数的量词）,(사람을 세는 말)
+嫌い,きらい,kirai,to dislike; disliked (kirai na),feelings_character,ne pas aimer; détesté (kirai na),no gustar; detestado (kirai na),não gostar; detestado (kirai na),讨厌; 讨厌的（kirai na）,싫어하다; 싫어하는 (kirai na)
+読む,よむ,yomu,to read,school_study,lire,leer,ler,读,읽다
+本,ほん,hon,book,school_study,livre,libro,livro,书,책
+書く,かく,kaku,to write,school_study,écrire,escribir,escrever,写,쓰다
+少し,すこし,sukoshi,a little,core_grammar,un peu,un poco,um pouco,一点儿,조금
+たくさん,たくさん,takusan,a lot,numbers_amounts,beaucoup,mucho,muito,很多,많이
+ご飯,ごはん,gohan,cooked rice; meal,food_dining,riz cuit; repas,arroz cocido; comida,arroz cozido; refeição,米饭; 饭,밥; 식사
+お茶,おちゃ,ocha,(green) tea,food_dining,thé (vert),té (verde),chá (verde),茶,차
+コーヒー,コーヒー,kōhī,coffee,food_dining,café,café,café,咖啡,커피
+家族,かぞく,kazoku,family,people_family,famille,familia,família,家人,가족
+お母さん,おかあさん,okāsan,mother,people_family,mère,madre,mãe,妈妈,어머니
+お父さん,おとうさん,otōsan,father,people_family,père,padre,pai,爸爸,아버지
+子ども,こども,kodomo,child,people_family,enfant,niño,criança,孩子,아이
+仕事,しごと,shigoto,work,work_office,travail,trabajo,trabalho,工作,일
+会社,かいしゃ,kaisha,company,work_office,entreprise,empresa,empresa,公司,회사
+働く,はたらく,hataraku,to work,work_office,travailler,trabajar,trabalhar,工作,일하다
+毎日,まいにち,mainichi,every day,time_calendar,tous les jours,todos los días,todos os dias,每天,매일
+起きる,おきる,okiru,to get up,home_daily,se lever,levantarse,levantar-se,起床,일어나다
+寝る,ねる,neru,to sleep; to go to bed,home_daily,dormir; se coucher,dormir; acostarse,dormir; ir para a cama,睡觉; 上床睡觉,자다; 잠자리에 들다
+～歳,さい,-sai,(counter for years of age),numbers_amounts,(compteur d'âge),(contador de años de edad),(contador de anos de idade),（表示年龄的量词）,(나이를 세는 말)
+ゼロ,ゼロ,zero,zero,numbers_amounts,zéro,cero,zero,零,영
+百,ひゃく,hyaku,hundred,numbers_amounts,cent,cien,cem,百,백
+千,せん,sen,thousand,numbers_amounts,mille,mil,mil,千,천
+万,まん,man,ten thousand,numbers_amounts,dix mille,diez mil,dez mil,万,만
+店,みせ,mise,store,shopping_money,magasin,tienda,loja,商店,가게
+買い物,かいもの,kaimono,shopping,shopping_money,courses,compras,compras,购物,쇼핑
+新しい,あたらしい,atarashii,new,describing,nouveau,nuevo,novo,新,새롭다
+なる,なる,naru,to become,everyday_actions,devenir,volverse,ficar,变成,되다
+いつも,いつも,itsumo,always,time_calendar,toujours,siempre,sempre,总是,항상
+学校,がっこう,gakkō,school,school_study,école,escuela,escola,学校,학교
+大学,だいがく,daigaku,university,school_study,université,universidad,universidade,大学,대학교
+勉強,べんきょう,benkyō,study,school_study,étude,estudio,estudo,学习,공부
+英語,えいご,eigo,English (language),school_study,anglais (langue),inglés (idioma),inglês (idioma),英语,영어
+時間,じかん,jikan,time,time_calendar,temps,tiempo,tempo,时间,시간
+上,うえ,ue,top; above,city_places,dessus; au-dessus,encima; arriba,em cima; acima,上面; 上方,위; 위쪽
+下,した,shita,under,city_places,dessous,debajo,embaixo,下面,아래
+中,なか,naka,inside,city_places,intérieur,dentro,dentro,里面,안
+前,まえ,mae,front,city_places,devant,frente,frente,前面,앞
+右,みぎ,migi,right,city_places,droite,derecha,direita,右边,오른쪽
+左,ひだり,hidari,left,city_places,gauche,izquierda,esquerda,左边,왼쪽
+一つ,ひとつ,hitotsu,one (thing),numbers_amounts,un (objet),uno (cosa),um (objeto),一个,하나
+二つ,ふたつ,futatsu,two (things),numbers_amounts,deux (objets),dos (cosas),dois (objetos),两个,둘
+三つ,みっつ,mittsu,three (things),numbers_amounts,trois (objets),tres (cosas),três (objetos),三个,셋
+四つ,よっつ,yottsu,four (things),numbers_amounts,quatre (objets),cuatro (cosas),quatro (objetos),四个,넷
+五つ,いつつ,itsutsu,five (things),numbers_amounts,cinq (objets),cinco (cosas),cinco (objetos),五个,다섯
+六つ,むっつ,muttsu,six (things),numbers_amounts,six (objets),seis (cosas),seis (objetos),六个,여섯
+七つ,ななつ,nanatsu,seven (things),numbers_amounts,sept (objets),siete (cosas),sete (objetos),七个,일곱
+八つ,やっつ,yattsu,eight (things),numbers_amounts,huit (objets),ocho (cosas),oito (objetos),八个,여덟
+九つ,ここのつ,kokonotsu,nine (things),numbers_amounts,neuf (objets),nueve (cosas),nove (objetos),九个,아홉
+食べ物,たべもの,tabemono,food,food_dining,nourriture,comida,comida,食物,음식
+飲み物,のみもの,nomimono,drink,food_dining,boisson,bebida,bebida,饮料,음료
+欲しい,ほしい,hoshii,to want (something),feelings_character,vouloir (quelque chose),querer (algo),querer (algo),想要,갖고 싶다
+面白い,おもしろい,omoshiroi,interesting; funny,describing,intéressant; drôle,interesante; gracioso,interessante; engraçado,有意思; 好笑,재미있다; 웃기다
+楽しい,たのしい,tanoshii,fun,feelings_character,amusant,divertido,divertido,开心,즐겁다
+そして,そして,soshite,and,core_grammar,et,y,e,并且,그리고
+それから,それから,sorekara,after that,core_grammar,ensuite,después,depois,然后,그다음에
+～時間,じかん,-jikan,(counter for hours),time_calendar,"(compteur d'heures, durée)",(contador de horas),(contador de horas),（…个小时）,(시간을 세는 말)
+天気,てんき,tenki,weather,weather_nature,temps (météo),tiempo (meteorológico),tempo (clima),天气,날씨
+雨,あめ,ame,rain,weather_nature,pluie,lluvia,chuva,雨,비
+暑い,あつい,atsui,hot (weather),weather_nature,chaud (temps),caluroso,quente (tempo),热（天气）,덥다
+寒い,さむい,samui,cold (weather),weather_nature,froid (temps),frío (clima),frio (tempo),冷（天气）,춥다
+家,いえ,ie,house,home_daily,maison,casa,casa,房子,집
+住む,すむ,sumu,to live (somewhere),home_daily,habiter,vivir (residir),morar,住,살다
+部屋,へや,heya,room,home_daily,pièce,habitación,cômodo (quarto),房间,방
+電車,でんしゃ,densha,train,travel_transport,train,tren,trem,火车,전철
+乗る,のる,noru,to ride; to get on,travel_transport,prendre; monter (dans),ir en; subir (a),andar de; embarcar,坐; 上（车）,타다
+バス,バス,basu,bus,travel_transport,bus,autobús,ônibus,公交车,버스
+車,くるま,kuruma,car,travel_transport,voiture,auto,carro,汽车,차
+近い,ちかい,chikai,near,city_places,proche,cerca,perto,近,가깝다
+遠い,とおい,tōi,far,city_places,loin,lejos,longe,远,멀다
+月曜日,げつようび,getsuyōbi,Monday,time_calendar,lundi,lunes,segunda-feira,星期一,월요일
+火曜日,かようび,kayōbi,Tuesday,time_calendar,mardi,martes,terça-feira,星期二,화요일
+水曜日,すいようび,suiyōbi,Wednesday,time_calendar,mercredi,miércoles,quarta-feira,星期三,수요일
+木曜日,もくようび,mokuyōbi,Thursday,time_calendar,jeudi,jueves,quinta-feira,星期四,목요일
+金曜日,きんようび,kin'yōbi,Friday,time_calendar,vendredi,viernes,sexta-feira,星期五,금요일
+土曜日,どようび,doyōbi,Saturday,time_calendar,samedi,sábado,sábado,星期六,토요일
+日曜日,にちようび,nichiyōbi,Sunday,time_calendar,dimanche,domingo,domingo,星期天,일요일
+午前,ごぜん,gozen,morning (a.m.),time_calendar,matin (avant midi),mañana (a. m.),manhã (até meio-dia),上午,오전
+午後,ごご,gogo,afternoon (p.m.),time_calendar,après-midi,tarde (p. m.),tarde,下午,오후
+もう,もう,mō,already; (one) more,core_grammar,déjà; encore,ya; otro más,já; mais,已经; 再,벌써; 더
+使う,つかう,tsukau,to use,everyday_actions,utiliser,usar,usar,用,쓰다
+電話,でんわ,denwa,telephone; phone call,media_tech,téléphone; appel,teléfono; llamada,telefone; ligação,电话,전화; 통화
+テレビ,テレビ,terebi,TV,media_tech,télé,tele,TV,电视,텔레비전
+映画,えいが,eiga,movie,leisure_sports,film,película,filme,电影,영화
+うち,うち,uchi,(one's) home,home_daily,chez soi,casa (hogar),casa (lar),家,집
+入る,はいる,hairu,to enter,everyday_actions,entrer,entrar,entrar,进,들어가다
+出る,でる,deru,to go out; to leave,everyday_actions,sortir; partir,salir; irse,sair; partir,出去; 离开,나가다; 떠나다
+歩く,あるく,aruku,to walk,everyday_actions,marcher,caminar,andar (a pé),走路,걷다
+先週,せんしゅう,senshū,last week,time_calendar,la semaine dernière,la semana pasada,semana passada,上周,지난주
+今週,こんしゅう,konshū,this week,time_calendar,cette semaine,esta semana,esta semana,这周,이번 주
+来週,らいしゅう,raishū,next week,time_calendar,la semaine prochaine,la próxima semana,semana que vem,下周,다음 주
+朝ご飯,あさごはん,asagohan,breakfast,food_dining,petit-déjeuner,desayuno,café da manhã,早饭,아침밥
+昼ご飯,ひるごはん,hirugohan,lunch,food_dining,déjeuner,almuerzo,almoço,午饭,점심
+晩ご飯,ばんごはん,bangohan,dinner,food_dining,dîner,cena,jantar,晚饭,저녁밥
+魚,さかな,sakana,fish,food_dining,poisson,pez (pescado),peixe,鱼,생선; 물고기
+料理,りょうり,ryōri,cooking; dish,food_dining,cuisine; plat,cocina; plato,culinária; prato,做菜; 菜,요리; 음식
+作る,つくる,tsukuru,to make,everyday_actions,"faire, fabriquer",hacer,fazer,做,만들다
+レストラン,レストラン,resutoran,restaurant,food_dining,restaurant,restaurante,restaurante,餐厅,레스토랑
+きれい,きれい,kirei,pretty; clean,describing,joli; propre,bonito; limpio,bonito; limpo,漂亮; 干净,예쁘다; 깨끗하다
+難しい,むずかしい,muzukashii,difficult,describing,difficile,difícil,difícil,难,어렵다
+漢字,かんじ,kanji,kanji (Chinese character),school_study,kanji,kanji,kanji,汉字,한자
+知る,しる,shiru,to know,talking_thinking,savoir (connaître),saber (conocer),saber (conhecer),知道,알다
+去年,きょねん,kyonen,last year,time_calendar,l'année dernière,el año pasado,ano passado,去年,작년
+今年,ことし,kotoshi,this year,time_calendar,cette année,este año,este ano,今年,올해
+来年,らいねん,rainen,next year,time_calendar,l'année prochaine,el próximo año,ano que vem,明年,내년
+～年,ねん,-nen,(suffix for years),time_calendar,(suffixe des années),(sufijo para años),(sufixo para anos),（表示年份或年数）,(해를 나타내는 말)
+～月,がつ,-gatsu,(suffix for month names),time_calendar,(suffixe des noms de mois),(sufijo de los meses),(sufixo dos meses),（表示月份）,(달 이름을 나타내는 말)
+～日,にち,-nichi,(day of the month; counter for days),time_calendar,(jour du mois; compteur de jours),(día del mes; contador de días),(dia do mês; contador de dias),（…号; …天）,(날짜; 날수를 세는 말)
+多い,おおい,ōi,many,numbers_amounts,nombreux,mucho(s),muito(s),多,많다
+持つ,もつ,motsu,to have; to carry,everyday_actions,avoir; porter,tener; llevar,ter; carregar,有; 拿,가지다; 들다
+入れる,いれる,ireru,to put in,everyday_actions,mettre (dans),meter,colocar (dentro),放进,넣다
+悪い,わるい,warui,bad,describing,mauvais,malo,ruim,不好,나쁘다
+手,て,te,hand,health_body,main,mano,mão,手,손
+病院,びょういん,byōin,hospital,health_body,hôpital,hospital,hospital,医院,병원
+こちら,こちら,kochira,this way; this person (polite),core_grammar,par ici; cette personne (poli),por aquí; esta persona (cortés),por aqui; esta pessoa (formal),这边; 这位,이쪽; 이분
+そちら,そちら,sochira,"there (near you, polite)",core_grammar,"là (près de toi, poli)","ahí (cerca de ti, cortés)","aí (perto de você, formal)",那边（你那边）,그쪽
+あちら,あちら,achira,over there (polite),core_grammar,là-bas (poli),allá (cortés),lá (formal),那边（远处）,저쪽
+どちら,どちら,dochira,which (of two); where (polite),core_grammar,lequel (des deux); où (poli),cuál (de los dos); dónde (cortés),qual (dos dois); onde (formal),哪个; 哪里,어느 쪽; 어디
+もっと,もっと,motto,more,core_grammar,plus,más,mais,更,더
+要る,いる,iru,to need,everyday_actions,avoir besoin de,necesitar,precisar,需要,필요하다
+早い,はやい,hayai,early,describing,tôt,temprano,cedo,早,이르다
+遅い,おそい,osoi,slow; late,describing,lent; tard,lento; tarde,lento; tarde,慢; 晚,느리다; 늦다
+まだ,まだ,mada,still; (not) yet,core_grammar,encore; (pas) encore,todavía; aún (no),ainda; (ainda) não,还; 还（没）,아직; 아직 (안)
+兄,あに,ani,(my) older brother,people_family,(mon) grand frère,(mi) hermano mayor,(meu) irmão mais velho,（我的）哥哥,(우리) 형/오빠
+姉,あね,ane,(my) older sister,people_family,(ma) grande sœur,(mi) hermana mayor,(minha) irmã mais velha,（我的）姐姐,(우리) 누나/언니
+弟,おとうと,otōto,(my) younger brother,people_family,(mon) petit frère,(mi) hermano menor,(meu) irmão mais novo,（我的）弟弟,(우리) 남동생
+妹,いもうと,imōto,(my) younger sister,people_family,(ma) petite sœur,(mi) hermana menor,(minha) irmã mais nova,（我的）妹妹,(우리) 여동생
+開ける,あける,akeru,to open,everyday_actions,ouvrir,abrir,abrir,打开,열다
+閉める,しめる,shimeru,to close,everyday_actions,fermer,cerrar,fechar,关上,닫다
+～だけ,だけ,-dake,"(only, just)",core_grammar,(seulement),"(solo, solamente)","(só, apenas)",（只，仅）,"(…만, …뿐)"
+意味,いみ,imi,meaning,talking_thinking,sens,significado,significado,意思,뜻
+銀行,ぎんこう,ginkō,bank,city_places,banque,banco,banco,银行,은행
+今月,こんげつ,kongetsu,this month,time_calendar,ce mois-ci,este mes,este mês,这个月,이번 달
+来月,らいげつ,raigetsu,next month,time_calendar,le mois prochain,el próximo mes,mês que vem,下个月,다음 달
+先月,せんげつ,sengetsu,last month,time_calendar,le mois dernier,el mes pasado,mês passado,上个月,지난달
+忙しい,いそがしい,isogashii,busy,work_office,occupé,ocupado,ocupado,忙,바쁘다
+立つ,たつ,tatsu,to stand,everyday_actions,se tenir debout,estar de pie,ficar em pé,站,서다
+座る,すわる,suwaru,to sit,everyday_actions,s'asseoir,sentarse,sentar-se,坐,앉다
+よく,よく,yoku,often; well,core_grammar,souvent; bien,a menudo; bien,muitas vezes; bem,经常; 好好地,자주; 잘
+痛い,いたい,itai,painful (it hurts),health_body,douloureux (avoir mal),doloroso (doler),dolorido (doer),疼,아프다
+～くらい,くらい,-kurai,"(about, approximately)",numbers_amounts,"(environ, à peu près)",(aproximadamente),"(mais ou menos, cerca de)",（大约，左右）,"(쯤, 정도)"
+パン,パン,pan,bread,food_dining,pain,pan,pão,面包,빵
+～ころ,ころ,-koro,"(around, for times)",time_calendar,"(vers, pour l'heure)","(a eso de, para la hora)","(por volta de, para horas)",（…左右，指时间）,"(…쯤, 시간)"
+着く,つく,tsuku,to arrive,travel_transport,arriver,llegar,chegar,到达,도착하다
+全部,ぜんぶ,zenbu,"all, everything",numbers_amounts,tout,todo,tudo,全部,전부
+始まる,はじまる,hajimaru,to begin,everyday_actions,commencer,empezar,começar,开始,시작되다
+終わる,おわる,owaru,to end,everyday_actions,finir,terminar,terminar,结束,끝나다
+自分,じぶん,jibun,oneself,core_grammar,soi-même,uno mismo,si mesmo,自己,자신
+同じ,おなじ,onaji,same,describing,même,mismo,mesmo,一样,같다
+次,つぎ,tsugi,next,time_calendar,suivant,siguiente,próximo,下一个,다음
+教える,おしえる,oshieru,to teach,school_study,enseigner,enseñar,ensinar,教,가르치다
+習う,ならう,narau,to learn (from someone),school_study,apprendre (auprès de qqn),aprender (con alguien),aprender (com alguém),跟…学,배우다
+道,みち,michi,road; way,city_places,route; chemin,calle; camino,rua; caminho,道路; 路,도로; 길
+まっすぐ,まっすぐ,massugu,straight (ahead),city_places,tout droit,derecho,reto,一直,똑바로
+曲がる,まがる,magaru,to turn,city_places,tourner,doblar,virar,拐弯,돌다
+隣,となり,tonari,next door; next to,city_places,voisin; à côté,de al lado; junto a,vizinho; ao lado,隔壁; 旁边,옆집; 옆
+病気,びょうき,byōki,illness,health_body,maladie,enfermedad,doença,病,병
+少ない,すくない,sukunai,few,numbers_amounts,peu (nombreux),poco,pouco,少,적다
+誰か,だれか,dareka,someone,core_grammar,quelqu'un,alguien,alguém,某人,누군가
+今晩,こんばん,konban,tonight,time_calendar,ce soir,esta noche,hoje à noite,今晚,오늘 밤
+貸す,かす,kasu,to lend,everyday_actions,prêter,prestar,emprestar,借给,빌려주다
+借りる,かりる,kariru,to borrow,everyday_actions,emprunter,tomar prestado,pegar emprestado,借,빌리다
+写真,しゃしん,shashin,photo,leisure_sports,photo,foto,foto,照片,사진
+有名,ゆうめい,yūmei,famous,describing,célèbre,famoso,famoso,有名,유명하다
+～個,こ,-ko,(counter for small objects),numbers_amounts,(compteur des petits objets),(contador de objetos pequeños),(contador de objetos pequenos),（小物件的量词）,(작은 물건을 세는 말)
+薬,くすり,kusuri,medicine,health_body,médicament,medicina,remédio,药,약
+みんな,みんな,minna,everyone,core_grammar,tout le monde,todos,todo mundo,大家,모두
+多分,たぶん,tabun,probably,talking_thinking,probablement,probablemente,provavelmente,大概,아마
+外国,がいこく,gaikoku,foreign country,travel_transport,pays étranger,país extranjero,país estrangeiro,外国,외국
+外国人,がいこくじん,gaikokujin,foreigner,people_family,étranger,extranjero,estrangeiro,外国人,외국인
+タクシー,タクシー,takushī,taxi,travel_transport,taxi,taxi,táxi,出租车,택시
+肉,にく,niku,meat,food_dining,viande,carne,carne,肉,고기
+野菜,やさい,yasai,vegetable,food_dining,légume,verdura,legume,蔬菜,채소
+卵,たまご,tamago,egg,food_dining,œuf,huevo,ovo,鸡蛋,달걀
+頭,あたま,atama,head,health_body,tête,cabeza,cabeça,头,머리
+静か,しずか,shizuka,quiet,describing,calme,tranquilo,silencioso,安静,조용하다
+時々,ときどき,tokidoki,sometimes,time_calendar,parfois,a veces,às vezes,有时候,가끔
+質問,しつもん,shitsumon,question,talking_thinking,question,pregunta,pergunta,问题,질문
+答える,こたえる,kotaeru,to answer,talking_thinking,répondre,responder,responder,回答,대답하다
+また,また,mata,again,core_grammar,de nouveau,otra vez,de novo,再,또
+便利,べんり,benri,convenient,describing,pratique,práctico,prático,方便,편리하다
+出かける,でかける,dekakeru,to go out,everyday_actions,sortir,salir,sair,出门,외출하다
+ホテル,ホテル,hoteru,hotel,travel_transport,hôtel,hotel,hotel,酒店,호텔
+切符,きっぷ,kippu,ticket,travel_transport,billet,boleto,bilhete,票,표
+長い,ながい,nagai,long,describing,long,largo,comprido,长,길다
+～週間,しゅうかん,-shūkan,(counter for weeks),time_calendar,(compteur de semaines),(contador de semanas),(contador de semanas),（…个星期）,(주를 세는 말)
+休み,やすみ,yasumi,day off; break,time_calendar,jour de congé; pause,día libre; descanso,folga; intervalo,休假; 休息,휴일; 쉬는 시간
+色,いろ,iro,color,describing,couleur,color,cor,颜色,색
+両親,りょうしん,ryōshin,parents,people_family,parents,padres,pais,父母,부모님
+兄弟,きょうだい,kyōdai,siblings,people_family,frères et sœurs,hermanos,irmãos,兄弟姐妹,형제자매
+疲れる,つかれる,tsukareru,to get tired,health_body,se fatiguer,cansarse,ficar cansado,累,피곤하다
+休む,やすむ,yasumu,to rest; to take time off,everyday_actions,se reposer; s'absenter,descansar; faltar,descansar; faltar,休息; 请假,쉬다; (학교·회사를) 빠지다
+宿題,しゅくだい,shukudai,homework,school_study,devoirs,tarea,lição de casa,作业,숙제
+初めて,はじめて,hajimete,for the first time,time_calendar,pour la première fois,por primera vez,pela primeira vez,第一次,처음
+後,あと,ato,after; later,time_calendar,après; plus tard,después; más tarde,depois; mais tarde,…之后; 待会儿,후; 나중
+自転車,じてんしゃ,jitensha,bicycle,travel_transport,vélo,bicicleta,bicicleta,自行车,자전거
+後ろ,うしろ,ushiro,behind,city_places,derrière,detrás,atrás,后面,뒤
+外,そと,soto,outside,city_places,dehors,afuera,fora,外面,밖
+近く,ちかく,chikaku,nearby,city_places,à proximité,cerca,perto,附近,근처
+春,はる,haru,spring,weather_nature,printemps,primavera,primavera,春天,봄
+夏,なつ,natsu,summer,weather_nature,été,verano,verão,夏天,여름
+秋,あき,aki,autumn,weather_nature,automne,otoño,outono,秋天,가을
+冬,ふゆ,fuyu,winter,weather_nature,hiver,invierno,inverno,冬天,겨울
+今朝,けさ,kesa,this morning,time_calendar,ce matin,esta mañana,hoje de manhã,今天早上,오늘 아침
+大好き,だいすき,daisuki,to love (like a lot),feelings_character,adorer,encantar,adorar,非常喜欢,아주 좋아하다
+遊ぶ,あそぶ,asobu,to play (have fun),leisure_sports,jouer (s'amuser),jugar (divertirse),brincar (se divertir),玩,놀다
+歌う,うたう,utau,to sing,leisure_sports,chanter,cantar,cantar,唱歌,노래하다
+音楽,おんがく,ongaku,music,leisure_sports,musique,música,música,音乐,음악
+皆さん,みなさん,minasan,everyone (addressing a group),greetings_social,vous tous,todos ustedes,todos vocês,各位,여러분
+困る,こまる,komaru,to be at a loss,feelings_character,être embêté,estar en apuros,ficar em apuros,为难,곤란하다
+体,からだ,karada,body,health_body,corps,cuerpo,corpo,身体,몸
+目,め,me,eye,health_body,œil,ojo,olho,眼睛,눈
+足,あし,ashi,foot; leg,health_body,pied; jambe,pie; pierna,pé; perna,脚; 腿,발; 다리
+降る,ふる,furu,"to fall (rain, snow)",weather_nature,"tomber (pluie, neige)","caer (lluvia, nieve)","cair (chuva, neve)",下（雨、雪）,"(비, 눈이) 내리다"
+傘,かさ,kasa,umbrella,weather_nature,parapluie,paraguas,guarda-chuva,伞,우산
+見せる,みせる,miseru,to show,everyday_actions,montrer,mostrar,mostrar,给…看,보여 주다
+出す,だす,dasu,to take out; to hand in,everyday_actions,sortir; remettre,sacar; entregar,tirar; entregar,拿出; 交,꺼내다; 내다
+取る,とる,toru,to take,everyday_actions,prendre,tomar,pegar,拿,집다
+年,とし,toshi,age; year,time_calendar,âge; année,edad; año,idade; ano,年龄; 年,나이; 해
+若い,わかい,wakai,young,people_family,jeune,joven,jovem,年轻,젊다
+誕生日,たんじょうび,tanjōbi,birthday,time_calendar,anniversaire,cumpleaños,aniversário,生日,생일
+生まれる,うまれる,umareru,to be born,people_family,naître,nacer,nascer,出生,태어나다
+男,おとこ,otoko,man,people_family,homme,hombre,homem,男人,남자
+女,おんな,onna,woman,people_family,femme,mujer,mulher,女人,여자
+結婚,けっこん,kekkon,marriage,people_family,mariage,matrimonio,casamento,结婚,결혼
+服,ふく,fuku,clothes,shopping_money,vêtements,ropa,roupa,衣服,옷
+着る,きる,kiru,to put on (clothes),home_daily,mettre (un vêtement),ponerse (ropa),vestir,穿（衣服）,(옷을) 입다
+売る,うる,uru,to sell,shopping_money,vendre,vender,vender,卖,팔다
+番号,ばんごう,bangō,"number (phone, etc.)",numbers_amounts,numéro,número,número,号码,번호
+何～,なん,nan-,"(prefix: how many, what)",core_grammar,"(préfixe : combien, quel)","(prefijo: cuántos, qué)","(prefixo: quantos, que)",（前缀: 几、什么）,"(접두사: 몇, 무슨)"
+こんな,こんな,konna,this kind of,core_grammar,ce genre de,este tipo de,este tipo de,这样的,이런
+一番,いちばん,ichiban,the most; number one,core_grammar,le plus; premier,el más; el primero,o mais; o primeiro,最; 第一,제일; 일등
+すぐに,すぐに,suguni,right away,time_calendar,tout de suite,enseguida,imediatamente,马上,바로
+大切,たいせつ,taisetsu,important; precious,describing,important; précieux,importante; valioso,importante; precioso,重要; 珍贵,중요하다; 소중하다
+言葉,ことば,kotoba,word; language,talking_thinking,mot; langue,palabra; idioma,palavra; língua,词语; 语言,단어; 언어
+話,はなし,hanashi,talk; story,talking_thinking,conversation; histoire,conversación; historia,conversa; história,谈话; 故事,말; 이야기
+忘れる,わすれる,wasureru,to forget,talking_thinking,oublier,olvidar,esquecer,忘记,잊다
+覚える,おぼえる,oboeru,to memorize; to remember,school_study,mémoriser; se souvenir,memorizar; recordar,decorar; lembrar,记住; 记得,외우다; 기억하다
+辞書,じしょ,jisho,dictionary,school_study,dictionnaire,diccionario,dicionário,词典,사전
+図書館,としょかん,toshokan,library,school_study,bibliothèque,biblioteca,biblioteca,图书馆,도서관
+授業,じゅぎょう,jugyō,class (lesson),school_study,cours,clase,aula,课,수업
+テスト,テスト,tesuto,test,school_study,contrôle,examen,prova,考试,시험
+練習,れんしゅう,renshū,practice,school_study,entraînement,práctica,treino,练习,연습
+上手,じょうず,jōzu,good at,describing,doué,"bueno (para), hábil",bom em,擅长,잘하다
+犬,いぬ,inu,dog,weather_nature,chien,perro,cachorro,狗,개
+花,はな,hana,flower,weather_nature,fleur,flor,flor,花,꽃
+山,やま,yama,mountain,weather_nature,montagne,montaña,montanha,山,산
+海,うみ,umi,sea,weather_nature,mer,mar,mar,海,바다
+飛行機,ひこうき,hikōki,airplane,travel_transport,avion,avión,avião,飞机,비행기
+旅行,りょこう,ryokō,trip,travel_transport,voyage,viaje,viagem,旅行,여행
+国,くに,kuni,country,travel_transport,pays,país,país,国家,나라
+町,まち,machi,town,city_places,ville,ciudad,cidade,城镇,동네
+公園,こうえん,kōen,park,city_places,parc,parque,parque,公园,공원
+降りる,おりる,oriru,to get off,travel_transport,descendre,bajarse,descer,下（车）,내리다
+風邪,かぜ,kaze,cold (illness),health_body,rhume,resfriado,resfriado,感冒,감기
+医者,いしゃ,isha,doctor,health_body,médecin,médico,médico,医生,의사
+ひらがな,ひらがな,hiragana,hiragana,school_study,hiragana,hiragana,hiragana,平假名,히라가나
+カタカナ,かたかな,katakana,katakana,school_study,katakana,katakana,katakana,片假名,가타카나
+古い,ふるい,furui,old (things),describing,vieux,viejo,velho,旧,오래되다
+かわいい,かわいい,kawaii,cute,describing,mignon,lindo,fofo,可爱,귀엽다
+お酒,おさけ,osake,alcohol; sake,food_dining,alcool; saké,alcohol; sake,bebida alcoólica; saquê,酒; 日本酒,술; 사케
+スポーツ,スポーツ,supōtsu,sport,leisure_sports,sport,deporte,esporte,运动,스포츠
+走る,はしる,hashiru,to run,leisure_sports,courir,correr,correr,跑,달리다
+問題,もんだい,mondai,problem; question,talking_thinking,problème; question,problema; pregunta,problema; questão,问题; 题目,문제
+かかる,かかる,kakaru,"to take (time, money)",time_calendar,"prendre (du temps, de l'argent)","tomar (tiempo, dinero)","levar (tempo, dinheiro)",花费（时间、金钱）,(시간이) 걸리다; (돈이) 들다
+～たち,たち,-tachi,(plural suffix for people),core_grammar,(suffixe du pluriel pour les personnes),(sufijo de plural para personas),(sufixo de plural para pessoas),（表示人的复数，…们）,"(사람의 복수를 나타내는 말, …들)"
+いかが,いかが,ikaga,how (polite),core_grammar,comment (poli),qué tal (cortés),que tal (educado),怎么样（礼貌）,어떠세요 (공손한 말)
+では,では,dewa,well then,core_grammar,"bon, alors","bueno, entonces","bom, então",那么,그럼
+もしもし,もしもし,moshimoshi,hello (on the phone),greetings_social,allô,hola (al teléfono),alô,喂（打电话时）,여보세요
+結構,けっこう,kekkō,"fine; no, thank you",greetings_social,bien; non merci,"bien; no, gracias","bom; não, obrigado",很好; 不用了,좋다; 됐어요
+お～,お,o-,(polite prefix),greetings_social,(préfixe de politesse),(prefijo de cortesía),(prefixo de cortesia),（表示礼貌的前缀）,(공손함을 나타내는 접두사)
+方,かた,kata,person (polite),greetings_social,personne (poli),persona (cortés),pessoa (educado),人（敬称）,분
+あまり,あまり,amari,not very (with negative),core_grammar,pas très (avec négation),no muy (con negación),não muito (com negativa),不太（接否定）,별로 (부정과 함께)
+ちょうど,ちょうど,chōdo,"exactly, just",core_grammar,"exactement, pile","exactamente, justo","exatamente, em ponto",正好，刚好,"딱, 정확히"
+ゆっくり,ゆっくり,yukkuri,slowly,core_grammar,lentement,despacio,devagar,慢慢地,천천히
+なぜ,なぜ,naze,why,core_grammar,pourquoi,por qué,por que,为什么,왜
+お手洗い,おてあらい,otearai,"restroom, toilet",city_places,toilettes,baño,banheiro,洗手间,화장실
+入り口,いりぐち,iriguchi,entrance,city_places,entrée,entrada,entrada,入口,입구
+出口,でぐち,deguchi,exit,city_places,sortie,salida,saída,出口,출구
+所,ところ,tokoro,place,city_places,endroit,lugar,lugar,地方,곳
+やる,やる,yaru,to do (casual),everyday_actions,faire (familier),hacer (coloquial),fazer (informal),做，干,하다 (구어)
+置く,おく,oku,"to put, to place",everyday_actions,"poser, mettre","poner, dejar","colocar, pôr",放,"놓다, 두다"
+頼む,たのむ,tanomu,to ask (a favor),talking_thinking,demander (un service),pedir (un favor),pedir (um favor),拜托，请求,부탁하다
+嫌,いや,iya,"unpleasant, disliked",feelings_character,"désagréable, détesté","desagradable, odioso","desagradável, detestável",讨厌,싫다
+大変,たいへん,taihen,"hard, tough",describing,"dur, pénible","duro, difícil","difícil, puxado",辛苦，不容易,힘들다
+いろいろ,いろいろ,iroiro,various,describing,"divers, toutes sortes de","varios, diversos","vários, diversos",各种各样,여러 가지
+あさって,あさって,asatte,the day after tomorrow,time_calendar,après-demain,pasado mañana,depois de amanhã,后天,모레
+毎朝,まいあさ,maiasa,every morning,time_calendar,tous les matins,todas las mañanas,toda manhã,每天早上,매일 아침
+毎晩,まいばん,maiban,every night,time_calendar,tous les soirs,todas las noches,toda noite,每天晚上,매일 밤
+毎週,まいしゅう,maishū,every week,time_calendar,toutes les semaines,todas las semanas,toda semana,每周,매주
+毎月,まいつき,maitsuki,every month,time_calendar,tous les mois,todos los meses,todo mês,每个月,매달
+毎年,まいとし,maitoshi,every year,time_calendar,tous les ans,todos los años,todo ano,每年,매년
+夕方,ゆうがた,yūgata,"late afternoon, evening",time_calendar,fin d'après-midi,atardecer,fim de tarde,傍晚,저녁때
+暇,ひま,hima,free (not busy),leisure_sports,libre (pas occupé),"libre, desocupado","livre, desocupado",有空,한가하다
+散歩,さんぽ,sanpo,"walk, stroll",leisure_sports,promenade,paseo,"passeio, caminhada",散步,산책
+パーティー,パーティー,pātī,party,greetings_social,fête,fiesta,festa,派对,파티
+赤い,あかい,akai,red,describing,rouge,rojo,vermelho,红,빨갛다
+青い,あおい,aoi,blue,describing,bleu,azul,azul,蓝,파랗다
+白い,しろい,shiroi,white,describing,blanc,blanco,branco,白,하얗다
+黒い,くろい,kuroi,black,describing,noir,negro,preto,黑,검다
+黄色い,きいろい,kiiroi,yellow,describing,jaune,amarillo,amarelo,黄,노랗다
+物,もの,mono,thing,core_grammar,chose,cosa,coisa,东西,"것, 물건"
+～など,など,-nado,"(and so on, etc.)",core_grammar,"(etc., entre autres)","(etcétera, entre otros)","(etc., entre outros)",（等等）,"(등, 따위)"
+～とき,とき,-toki,"(when, at the time of)",core_grammar,"(quand, au moment où)","(cuando, en el momento de)","(quando, na época de)",（…的时候）,(…때)
+～中,ちゅう,-chū,"(during, in the middle of)",core_grammar,"(en cours de, pendant)","(durante, en medio de)","(durante, no meio de)",（正在…中）,(…중)
+半分,はんぶん,hanbun,half,numbers_amounts,moitié,mitad,metade,一半,절반
+開く,あく,aku,to open (intransitive),everyday_actions,ouvrir (intransitif),abrirse,abrir (intransitivo),开（门等）,열리다
+閉まる,しまる,shimaru,to close (intransitive),everyday_actions,fermer (intransitif),cerrarse,fechar (intransitivo),关（门等）,닫히다
+電気,でんき,denki,electricity; light,home_daily,électricité; lumière,electricidad; luz,eletricidade; luz,电; 电灯,전기; 불
+つける,つける,tsukeru,to turn on,home_daily,allumer,encender,"ligar, acender",打开（电器）,켜다
+消す,けす,kesu,to turn off; to erase,everyday_actions,éteindre; effacer,apagar; borrar,desligar; apagar,关掉; 擦掉,끄다; 지우다
+ドア,ドア,doa,door,home_daily,porte,puerta,porta,门,문
+窓,まど,mado,window,home_daily,fenêtre,ventana,janela,窗户,창문
+鍵,かぎ,kagi,key,home_daily,clé,llave,chave,钥匙,열쇠
+明るい,あかるい,akarui,bright; cheerful,describing,lumineux; gai,luminoso; alegre,claro; alegre,明亮; 开朗,밝다; 명랑하다
+暗い,くらい,kurai,dark,describing,sombre,oscuro,escuro,暗,어둡다
+～回,かい,-kai,(counter for times),numbers_amounts,(compteur de fois),(contador de veces),(contador de vezes),（表示次数的量词）,(횟수를 세는 말)
+～番,ばん,-ban,(number ~ in a series),numbers_amounts,(numéro ~ dans une série),(número ~ en una serie),(número ~ numa sequência),（第~号）,(차례를 나타내는 ~번)
+～本,ほん,-hon,"(counter for long, thin objects)",numbers_amounts,(compteur des objets longs et fins),(contador de objetos largos y delgados),(contador de objetos longos e finos),（长条物的量词）,(가늘고 긴 물건을 세는 말)
+～枚,まい,-mai,(counter for flat things),numbers_amounts,(compteur des objets plats),(contador de objetos planos),(contador de objetos planos),（扁平物的量词，张）,(얇고 평평한 것을 세는 말)
+時計,とけい,tokei,"watch, clock",time_calendar,"montre, horloge",reloj,relógio,钟表,시계
+～前,まえ,-mae,"(... ago, before)",time_calendar,"(il y a ..., avant)","(hace ..., antes)","(... atrás, antes)",（…以前）,(~ 전)
+～過ぎ,すぎ,-sugi,"(past, after: time)",core_grammar,"(passé, après: heure)","(pasadas, después de: hora)","(passado, depois de: hora)",（…过后，时间）,(시간이 ~ 지나서)
+～か月,かげつ,-kagetsu,(... months: duration),time_calendar,(... mois: durée),(... meses: duración),(... meses: duração),（…个月）,(~ 개월)
+一日,いちにち,ichinichi,one day (duration),time_calendar,une journée,un día (duración),um dia (duração),一天,하루
+下手,へた,heta,"bad at, unskilled",describing,"pas doué, mauvais (en)","malo (para), torpe","ruim (em), sem jeito",不擅长,서투르다
+お兄さん,おにいさん,oniisan,older brother (polite),people_family,grand frère (poli),hermano mayor (cortés),irmão mais velho (educado),哥哥（尊称）,"형, 오빠 (공손한 말)"
+お姉さん,おねえさん,onēsan,older sister (polite),people_family,grande sœur (poli),hermana mayor (cortés),irmã mais velha (educado),姐姐（尊称）,"누나, 언니 (공손한 말)"
+おじいさん,おじいさん,ojiisan,grandfather; old man,people_family,grand-père; vieux monsieur,abuelo; anciano,avô; senhor idoso,爷爷; 老大爷,할아버지
+おばあさん,おばあさん,obāsan,grandmother; old woman,people_family,grand-mère; vieille dame,abuela; anciana,avó; senhora idosa,奶奶; 老奶奶,할머니
+男の子,おとこのこ,otokonoko,boy,people_family,garçon,niño,menino,男孩,남자아이
+女の子,おんなのこ,onnanoko,girl,people_family,fille,niña,menina,女孩,여자아이
+大人,おとな,otona,adult,people_family,adulte,adulto,adulto,成年人,어른
+留学生,りゅうがくせい,ryūgakusei,international student,school_study,étudiant étranger,estudiante extranjero,estudante estrangeiro,留学生,유학생
+教室,きょうしつ,kyōshitsu,classroom,school_study,salle de classe,salón de clases,sala de aula,教室,교실
+机,つくえ,tsukue,desk,school_study,bureau (meuble),escritorio,escrivaninha,书桌,책상
+ペン,ペン,pen,pen,school_study,stylo,bolígrafo,caneta,笔,펜
+ノート,ノート,nōto,notebook,school_study,cahier,cuaderno,caderno,笔记本,공책
+ページ,ページ,pēji,page,school_study,page,página,página,页,페이지
+紙,かみ,kami,paper,school_study,papier,papel,papel,纸,종이
+洗う,あらう,arau,to wash,home_daily,laver,lavar,lavar,洗,씻다
+お風呂,おふろ,ofuro,bath,home_daily,bain,baño (en bañera),banho (de banheira),洗澡（泡澡）,목욕
+シャワー,シャワー,shawā,shower,home_daily,douche,ducha,chuveiro (banho),淋浴,샤워
+洗濯,せんたく,sentaku,"laundry, washing",home_daily,lessive,lavado de ropa,lavar roupa,洗衣服,빨래
+掃除,そうじ,sōji,cleaning,home_daily,ménage,limpieza,limpeza,打扫,청소
+台所,だいどころ,daidokoro,kitchen,home_daily,cuisine (pièce),cocina,cozinha,厨房,부엌
+甘い,あまい,amai,sweet,food_dining,sucré,dulce,doce,甜,달다
+辛い,からい,karai,spicy,food_dining,épicé,picante,apimentado,辣,맵다
+まずい,まずい,mazui,bad-tasting,food_dining,mauvais (au goût),malo (de sabor),ruim (de sabor),难吃,맛없다
+果物,くだもの,kudamono,fruit,food_dining,fruit,fruta,fruta,水果,과일
+牛乳,ぎゅうにゅう,gyūnyū,milk,food_dining,lait,leche,leite,牛奶,우유
+お菓子,おかし,okashi,"sweets, snacks",food_dining,"friandises, gâteaux","dulces, golosinas","doces, guloseimas",点心，零食,과자
+箸,はし,hashi,chopsticks,food_dining,baguettes,palillos,pauzinhos (hashi),筷子,젓가락
+テーブル,テーブル,tēburu,table,home_daily,table,mesa,mesa,桌子,테이블
+椅子,いす,isu,chair,home_daily,chaise,silla,cadeira,椅子,의자
+ベッド,ベッド,beddo,bed,home_daily,lit,cama,cama,床,침대
+一日,ついたち,tsuitachi,first day of the month,time_calendar,le 1er (du mois),día 1 (del mes),dia 1 (do mês),一号,1일 (날짜)
+二日,ふつか,futsuka,second day of the month; two days,time_calendar,le 2 (du mois); deux jours,día 2 (del mes); dos días,dia 2 (do mês); dois dias,二号; 两天,2일 (날짜); 이틀
+三日,みっか,mikka,third day of the month; three days,time_calendar,le 3 (du mois); trois jours,día 3 (del mes); tres días,dia 3 (do mês); três dias,三号; 三天,3일 (날짜); 3일간
+四日,よっか,yokka,fourth day of the month; four days,time_calendar,le 4 (du mois); quatre jours,día 4 (del mes); cuatro días,dia 4 (do mês); quatro dias,四号; 四天,4일 (날짜); 4일간
+五日,いつか,itsuka,fifth day of the month; five days,time_calendar,le 5 (du mois); cinq jours,día 5 (del mes); cinco días,dia 5 (do mês); cinco dias,五号; 五天,5일 (날짜); 5일간
+六日,むいか,muika,sixth day of the month; six days,time_calendar,le 6 (du mois); six jours,día 6 (del mes); seis días,dia 6 (do mês); seis dias,六号; 六天,6일 (날짜); 6일간
+七日,なのか,nanoka,seventh day of the month; seven days,time_calendar,le 7 (du mois); sept jours,día 7 (del mes); siete días,dia 7 (do mês); sete dias,七号; 七天,7일 (날짜); 7일간
+八日,ようか,yōka,eighth day of the month; eight days,time_calendar,le 8 (du mois); huit jours,día 8 (del mes); ocho días,dia 8 (do mês); oito dias,八号; 八天,8일 (날짜); 8일간
+九日,ここのか,kokonoka,ninth day of the month; nine days,time_calendar,le 9 (du mois); neuf jours,día 9 (del mes); nueve días,dia 9 (do mês); nove dias,九号; 九天,9일 (날짜); 9일간
+十日,とおか,tōka,tenth day of the month; ten days,time_calendar,le 10 (du mois); dix jours,día 10 (del mes); diez días,dia 10 (do mês); dez dias,十号; 十天,10일 (날짜); 10일간
+二十日,はつか,hatsuka,twentieth day of the month; twenty days,time_calendar,le 20 (du mois); vingt jours,día 20 (del mes); veinte días,dia 20 (do mês); vinte dias,二十号; 二十天,20일 (날짜); 20일간
+晴れ,はれ,hare,sunny weather,weather_nature,beau temps,tiempo soleado,tempo ensolarado,晴天,맑은 날씨
+曇り,くもり,kumori,cloudy weather,weather_nature,temps nuageux,tiempo nublado,tempo nublado,阴天,흐린 날씨
+雪,ゆき,yuki,snow,weather_nature,neige,nieve,neve,雪,눈
+風,かぜ,kaze,wind,weather_nature,vent,viento,vento,风,바람
+空,そら,sora,sky,weather_nature,ciel,cielo,céu,天空,하늘
+暖かい,あたたかい,atatakai,warm,weather_nature,doux (temps),cálido,ameno,暖和,따뜻하다
+涼しい,すずしい,suzushii,cool,weather_nature,frais,fresco,fresco,凉快,시원하다
+冷たい,つめたい,tsumetai,cold (to the touch),describing,froid (au toucher),frío (al tacto),frio (ao toque),冰凉（触感）,차갑다
+夏休み,なつやすみ,natsuyasumi,summer vacation,time_calendar,vacances d'été,vacaciones de verano,férias de verão,暑假,여름 방학
+～中,じゅう,-jū,"(throughout, all through)",time_calendar,(tout au long de),(durante todo),(durante todo),（整…，全…）,(…내내)
+顔,かお,kao,face,health_body,visage,cara,rosto,脸,얼굴
+口,くち,kuchi,mouth,health_body,bouche,boca,boca,嘴,입
+耳,みみ,mimi,ear,health_body,oreille,oreja,orelha,耳朵,귀
+鼻,はな,hana,nose,health_body,nez,nariz,nariz,鼻子,코
+歯,は,ha,tooth,health_body,dent,diente,dente,牙齿,이
+おなか,おなか,onaka,"stomach, belly",health_body,ventre,barriga,barriga,肚子,배
+声,こえ,koe,voice,talking_thinking,voix,voz,voz,声音,목소리
+呼ぶ,よぶ,yobu,to call (someone),everyday_actions,appeler,llamar,chamar,叫,부르다
+かける,かける,kakeru,to make (a phone call),media_tech,passer (un appel),hacer (una llamada),fazer (uma ligação),打（电话）,(전화를) 걸다
+切る,きる,kiru,to cut,everyday_actions,couper,cortar,cortar,切,자르다
+地下鉄,ちかてつ,chikatetsu,subway,travel_transport,métro,metro,metrô,地铁,지하철
+止まる,とまる,tomaru,to stop,travel_transport,s'arrêter,detenerse,parar,停,멈추다
+荷物,にもつ,nimotsu,luggage,travel_transport,bagages,equipaje,bagagem,行李,짐
+地図,ちず,chizu,map,city_places,carte (plan),mapa,mapa,地图,지도
+そば,そば,soba,"near, beside",city_places,"près, à côté","cerca, al lado","perto, ao lado",旁边,옆
+横,よこ,yoko,"side, beside",city_places,à côté (de),al lado (de),ao lado (de),旁边,옆
+建物,たてもの,tatemono,building,city_places,bâtiment,edificio,prédio,建筑物,건물
+郵便局,ゆうびんきょく,yūbinkyoku,post office,city_places,bureau de poste,oficina de correos,correio,邮局,우체국
+デパート,デパート,depāto,department store,shopping_money,grand magasin,tienda por departamentos,loja de departamentos,百货商店,백화점
+～階,かい,-kai,(counter for floors),numbers_amounts,(compteur des étages),(contador de pisos),(contador de andares),（楼层的量词）,(층을 세는 말)
+～屋,や,-ya,"(shop, store)",shopping_money,"(boutique, magasin)",(tienda),(loja),（…店）,(…가게)
+財布,さいふ,saifu,wallet,shopping_money,portefeuille,billetera,carteira,钱包,지갑
+なくす,なくす,nakusu,to lose,everyday_actions,perdre,perder,perder,弄丢,잃어버리다
+返す,かえす,kaesu,to return (something),everyday_actions,rendre,devolver,devolver,还,돌려주다
+靴,くつ,kutsu,shoes,shopping_money,chaussures,zapatos,sapatos,鞋,신발
+シャツ,シャツ,shatsu,shirt,shopping_money,chemise,camisa,camisa,衬衫,셔츠
+脱ぐ,ぬぐ,nugu,"to take off (clothes, shoes)",home_daily,"enlever (vêtement, chaussures)","quitarse (ropa, zapatos)","tirar (roupa, sapatos)",脱（衣服、鞋）,벗다
+はく,はく,haku,"to put on (shoes, pants)",home_daily,"mettre (chaussures, pantalon)","ponerse (zapatos, pantalón)","calçar (sapatos, calça)",穿（鞋、裤子）,"(신발을) 신다, (바지를) 입다"
+重い,おもい,omoi,heavy,describing,lourd,pesado,pesado,重,무겁다
+広い,ひろい,hiroi,"spacious, wide",describing,"spacieux, large",amplio,"amplo, espaçoso",宽敞,넓다
+短い,みじかい,mijikai,short (length),describing,court,corto,curto,短,짧다
+弱い,よわい,yowai,weak,describing,faible,débil,fraco,弱,약하다
+危ない,あぶない,abunai,dangerous,law_safety,dangereux,peligroso,perigoso,危险,위험하다
+歌,うた,uta,song,leisure_sports,chanson,canción,canção,歌,노래
+映画館,えいがかん,eigakan,movie theater,leisure_sports,cinéma (salle),cine,cinema,电影院,영화관
+撮る,とる,toru,to take (a photo),leisure_sports,prendre (une photo),tomar (una foto),tirar (uma foto),拍（照片）,(사진을) 찍다
+泳ぐ,およぐ,oyogu,to swim,leisure_sports,nager,nadar,nadar,游泳,수영하다
+動物,どうぶつ,dōbutsu,animal,weather_nature,animal,animal,animal,动物,동물
+猫,ねこ,neko,cat,weather_nature,chat,gato,gato,猫,고양이
+つまらない,つまらない,tsumaranai,boring,describing,ennuyeux,aburrido,chato,无聊,재미없다
+新聞,しんぶん,shinbun,newspaper,media_tech,journal,periódico,jornal,报纸,신문
+雑誌,ざっし,zasshi,magazine,media_tech,magazine,revista,revista,杂志,잡지
+ニュース,ニュース,nyūsu,news,media_tech,actualités,noticias,notícias,新闻,뉴스
+上げる,あげる,ageru,to raise,everyday_actions,lever,levantar,levantar,举起,올리다
+引く,ひく,hiku,to pull,everyday_actions,tirer,tirar (de),puxar,拉,당기다
+消える,きえる,kieru,to go out (light); to disappear,everyday_actions,s'éteindre; disparaître,apagarse; desaparecer,apagar; sumir,熄灭; 消失,꺼지다; 사라지다
+箱,はこ,hako,box,home_daily,boîte,caja,caixa,盒子,상자
+こっち,こっち,kotchi,this way (casual),core_grammar,par ici (familier),por aquí (coloquial),pra cá (coloquial),这边,이쪽
+そっち,そっち,sotchi,"that way (near you, casual)",core_grammar,"par là (près de toi, familier)",por ahí (coloquial),por aí (coloquial),那边（你那边）,그쪽
+あっち,あっち,atchi,over there (casual),core_grammar,là-bas (familier),allá (coloquial),lá (coloquial),那边（远处）,저쪽
+どっち,どっち,dotchi,which one (of two),core_grammar,lequel (des deux),cuál (de los dos),qual (dos dois),哪个（两者中）,어느 쪽
+どなた,どなた,donata,who (polite),core_grammar,qui (poli),quién (cortés),quem (formal),哪位,어느 분
+晩,ばん,ban,evening,time_calendar,soir,noche,noite,晚上,저녁
+喫茶店,きっさてん,kissaten,café,food_dining,café,cafetería,café,咖啡馆,카페
+しかし,しかし,shikashi,however,core_grammar,cependant,sin embargo,porém,然而,그러나
+速い,はやい,hayai,fast,describing,rapide,rápido,rápido,快,빠르다
+アパート,アパート,apāto,apartment,home_daily,appartement,apartamento,apartamento,公寓,아파트
+エレベーター,エレベーター,erebētā,elevator,city_places,ascenseur,ascensor,elevador,电梯,엘리베이터
+おととい,おととい,ototoi,the day before yesterday,time_calendar,avant-hier,anteayer,anteontem,前天,그저께
+お弁当,おべんとう,obentō,boxed lunch,food_dining,bento,bento,marmita,便当,도시락
+勤める,つとめる,tsutomeru,to work (for a company),work_office,travailler (pour),trabajar (en),trabalhar (em),任职,근무하다
+それでは,それでは,soredewa,well then,core_grammar,"bon, alors","bueno, entonces","bom, então",那么,그럼
+～台,だい,-dai,"(counter for machines, vehicles)",numbers_amounts,"(compteur des machines, véhicules)","(contador de máquinas, vehículos)","(contador de máquinas, veículos)",（机器、车辆的量词）,(차나 기계를 세는 말)
+かばん,かばん,kaban,bag,shopping_money,sac,bolso,bolsa,包,가방
+狭い,せまい,semai,"narrow, small (space)",describing,"étroit, petit (espace)","estrecho, pequeño","estreito, apertado",窄小,좁다
+手紙,てがみ,tegami,letter,city_places,lettre,carta,carta,信,편지
+切手,きって,kitte,postage stamp,city_places,timbre,sello (postal),selo,邮票,우표
+クラス,クラス,kurasu,class (group of students),school_study,classe,clase,turma,班,반
+鉛筆,えんぴつ,enpitsu,pencil,school_study,crayon,lápiz,lápis,铅笔,연필
+汚い,きたない,kitanai,dirty,describing,sale,sucio,sujo,脏,더럽다
+浴びる,あびる,abiru,to take (a shower),home_daily,prendre (une douche),darse (una ducha),tomar (banho),冲（澡）,(샤워를) 하다
+東,ひがし,higashi,east,city_places,est,este,leste,东,동쪽
+西,にし,nishi,west,city_places,ouest,oeste,oeste,西,서쪽
+南,みなみ,minami,south,city_places,sud,sur,sul,南,남쪽
+北,きた,kita,north,city_places,nord,norte,norte,北,북쪽
+交差点,こうさてん,kōsaten,intersection,city_places,carrefour,cruce,cruzamento,十字路口,교차로
+渡る,わたる,wataru,to cross,city_places,traverser,cruzar,atravessar,过（桥、马路）,건너다
+渡す,わたす,watasu,to hand over,everyday_actions,remettre,entregar,entregar,交给,건네다
+カメラ,カメラ,kamera,camera,media_tech,appareil photo,cámara,câmera,相机,카메라
+冷蔵庫,れいぞうこ,reizōko,refrigerator,home_daily,réfrigérateur,refrigerador,geladeira,冰箱,냉장고
+熱い,あつい,atsui,hot (to the touch),describing,chaud (au toucher),caliente (al tacto),quente (ao toque),烫,뜨겁다
+～杯,はい,-hai,"(counter for cups, glasses)",numbers_amounts,"(compteur de tasses, verres)","(contador de tazas, vasos)","(contador de xícaras, copos)",（杯数的量词）,(잔을 세는 말)
+コップ,コップ,koppu,"glass, cup",food_dining,verre,vaso,copo,杯子,컵
+お皿,おさら,osara,"plate, dish",food_dining,assiette,plato,prato,盘子,접시
+階段,かいだん,kaidan,stairs,city_places,escalier,escaleras,escada,楼梯,계단
+角,かど,kado,corner (of a street),city_places,coin (de rue),esquina,esquina,拐角,모퉁이
+うるさい,うるさい,urusai,noisy,describing,bruyant,ruidoso,barulhento,吵,시끄럽다
+～冊,さつ,-satsu,(counter for books),numbers_amounts,(compteur des livres),(contador de libros),(contador de livros),（书本的量词）,(책을 세는 말)
+帽子,ぼうし,bōshi,"hat, cap",shopping_money,"chapeau, casquette","sombrero, gorra","chapéu, boné",帽子,모자
+かぶる,かぶる,kaburu,to put on (a hat),home_daily,mettre (un chapeau),ponerse (un sombrero),pôr (um chapéu),戴（帽子）,(모자를) 쓰다
+眼鏡,めがね,megane,glasses,shopping_money,lunettes,lentes,óculos,眼镜,안경
+掛ける,かける,kakeru,to wear (glasses); to hang,everyday_actions,porter (des lunettes); accrocher,ponerse (lentes); colgar,pôr (óculos); pendurar,戴（眼镜）; 挂,(안경을) 쓰다; 걸다
+にぎやか,にぎやか,nigiyaka,lively,describing,animé,animado,movimentado,热闹,번화하다
+晴れる,はれる,hareru,to clear up (weather),weather_nature,se dégager (ciel),despejarse,abrir (o tempo),放晴,(날씨가) 개다
+吹く,ふく,fuku,to blow,weather_nature,souffler,soplar,soprar,吹,불다
+先,さき,saki,ahead; first (before others),time_calendar,devant; d'abord,adelante; primero,à frente; primeiro,前面; 先,앞; 먼저
+初め,はじめ,hajime,beginning,time_calendar,début,principio,começo,开头,처음
+食堂,しょくどう,shokudō,cafeteria,food_dining,cantine,comedor,refeitório,食堂,구내식당
+牛肉,ぎゅうにく,gyūniku,beef,food_dining,bœuf,carne de res,carne bovina,牛肉,소고기
+豚肉,ぶたにく,butaniku,pork,food_dining,porc,carne de cerdo,carne de porco,猪肉,돼지고기
+強い,つよい,tsuyoi,strong,describing,fort,fuerte,forte,强,강하다
+軽い,かるい,karui,light (not heavy),describing,léger,ligero,leve,轻,가볍다
+交番,こうばん,kōban,police box,law_safety,poste de police,caseta de policía,posto policial,派出所,파출소
+おまわりさん,おまわりさん,omawarisan,police officer,law_safety,agent de police,policía,policial,警察,경찰관
+ほか,ほか,hoka,other,core_grammar,autre,otro,outro,别的,다른
+押す,おす,osu,to press; to push,everyday_actions,appuyer; pousser,presionar; empujar,apertar; empurrar,按; 推,누르다; 밀다
+並ぶ,ならぶ,narabu,to line up,everyday_actions,faire la queue,hacer fila,fazer fila,排队,줄을 서다
+スカート,スカート,sukāto,skirt,shopping_money,jupe,falda,saia,裙子,치마
+ズボン,ズボン,zubon,pants,shopping_money,pantalon,pantalón,calça,裤子,바지
+靴下,くつした,kutsushita,socks,shopping_money,chaussettes,calcetines,meias,袜子,양말
+易しい,やさしい,yasashii,easy,describing,facile,fácil,fácil,容易,쉽다
+作文,さくぶん,sakubun,essay (school),school_study,rédaction,redacción,redação,作文,작문
+～度,ど,-do,(counter for times); (degrees),numbers_amounts,(compteur de fois); (degrés),(contador de veces); (grados),(contador de vezes); (graus),（次数的量词）;（度）,"(번, 횟수를 세는 말); (도)"
+メートル,メートル,mētoru,meter,numbers_amounts,mètre,metro,metro,米,미터
+キロメートル,キロメートル,kiromētoru,kilometer,numbers_amounts,kilomètre,kilómetro,quilômetro,公里,킬로미터
+向こう,むこう,mukō,the other side,city_places,l'autre côté,el otro lado,o outro lado,对面,건너편
+辺,へん,hen,area (around),city_places,coin (alentours),zona,região,一带,근처
+～側,がわ,-gawa,(… side),city_places,(côté …),(lado …),(lado …),（…侧）,(…쪽)
+橋,はし,hashi,bridge,city_places,pont,puente,ponte,桥,다리
+川,かわ,kawa,river,weather_nature,rivière,río,rio,河,강
+鳥,とり,tori,bird,weather_nature,oiseau,pájaro,pássaro,鸟,새
+飛ぶ,とぶ,tobu,to fly,everyday_actions,voler,volar,voar,飞,날다
+カレー,カレー,karē,curry,food_dining,curry,curry,curry,咖喱,카레
+塩,しお,shio,salt,food_dining,sel,sal,sal,盐,소금
+砂糖,さとう,satō,sugar,food_dining,sucre,azúcar,açúcar,糖,설탕
+しょうゆ,しょうゆ,shōyu,soy sauce,food_dining,sauce soja,salsa de soja,shoyu,酱油,간장
+低い,ひくい,hikui,low; short (height),describing,bas,bajo,baixo,低,낮다
+太い,ふとい,futoi,thick (in diameter),describing,épais (en diamètre),grueso (de diámetro),grosso (de diâmetro),粗,굵다
+細い,ほそい,hosoi,thin (in diameter),describing,fin,delgado,fino,细,가늘다
+奥さん,おくさん,okusan,(someone's) wife,people_family,femme (de quelqu'un),esposa (de alguien),esposa (de alguém),太太,부인
+ペット,ペット,petto,pet,home_daily,animal de compagnie,mascota,animal de estimação,宠物,반려동물
+～匹,ひき,-hiki,(counter for small animals),numbers_amounts,(compteur des petits animaux),(contador de animales pequeños),(contador de animais pequenos),（小动物的量词）,(작은 동물을 세는 말)
+庭,にわ,niwa,garden,home_daily,jardin,jardín,quintal,院子,마당
+木,き,ki,tree,weather_nature,arbre,árbol,árvore,树,나무
+咲く,さく,saku,to bloom,weather_nature,fleurir,florecer,florescer,开（花）,(꽃이) 피다
+絵,え,e,picture,leisure_sports,"dessin, tableau","dibujo, pintura","desenho, pintura",画,그림
+弾く,ひく,hiku,to play (an instrument),leisure_sports,jouer (d'un instrument),tocar (un instrumento),tocar (um instrumento),弹（乐器）,(악기를) 치다
+プール,プール,pūru,swimming pool,leisure_sports,piscine,piscina,piscina,游泳池,수영장
+登る,のぼる,noboru,to climb,leisure_sports,grimper,subir,subir,爬（山）,오르다
+鶏肉,とりにく,toriniku,chicken (meat),food_dining,poulet,pollo,frango,鸡肉,닭고기
+スプーン,スプーン,supūn,spoon,food_dining,cuillère,cuchara,colher,勺子,숟가락
+フォーク,フォーク,fōku,fork,food_dining,fourchette,tenedor,garfo,叉子,포크
+ナイフ,ナイフ,naifu,knife,food_dining,couteau,cuchillo,faca,刀,칼
+茶色,ちゃいろ,chairo,brown,describing,marron,marrón,marrom,棕色,갈색
+緑,みどり,midori,green,describing,vert,verde,verde,绿色,초록색
+磨く,みがく,migaku,to brush (teeth); to polish,home_daily,brosser (les dents); faire briller,cepillar (los dientes); pulir,escovar (os dentes); polir,刷（牙）; 擦亮,(이를) 닦다; 윤을 내다
+吸う,すう,suu,to inhale; to smoke,health_body,aspirer; fumer,aspirar; fumar,inspirar; fumar,吸; 抽（烟）,들이마시다; (담배를) 피우다
+死ぬ,しぬ,shinu,to die,health_body,mourir,morir,morrer,死,죽다
+丈夫,じょうぶ,jōbu,sturdy; healthy,describing,solide; en bonne santé,resistente; sano,resistente; saudável,结实; 健壮,튼튼하다; 건강하다
+カレンダー,カレンダー,karendā,calendar,time_calendar,calendrier,calendario,calendário,日历,달력
+キログラム,キログラム,kiroguramu,kilogram,numbers_amounts,kilogramme,kilogramo,quilograma,公斤,킬로그램
+～ずつ,ずつ,-zutsu,"(… at a time, … each)",numbers_amounts,"(… à la fois, … chacun)","(de … en …, … cada uno)","(de … em …, … cada)",（每…，各…）,(…씩)
+薄い,うすい,usui,thin (flat things); weak (taste),describing,mince; léger (goût),delgado; suave (sabor),fino; fraco (sabor),薄; 淡,얇다; 연하다
+ああ,ああ,ā,"ah, oh",talking_thinking,"ah, oh","ah, oh","ah, oh",啊,아
+私,わたくし,watakushi,I (formal),core_grammar,"je, moi (formel)",yo (formal),eu (formal),我（正式场合）,저
+さあ,さあ,sā,come on; well (hesitation),talking_thinking,allez; eh bien (hésitation),vamos; pues (duda),vamos; bem (hesitação),来吧; 这个嘛,자; 글쎄
+大きな,おおきな,ōkina,big,describing,grand,grande,grande,大,큰
+小さな,ちいさな,chiisana,small,describing,petit,pequeño,pequeno,小,작은
+白,しろ,shiro,white,describing,blanc,blanco,branco,白色,흰색
+黒,くろ,kuro,black,describing,noir,negro,preto,黑色,검은색
+赤,あか,aka,red,describing,rouge,rojo,vermelho,红色,빨간색
+青,あお,ao,blue,describing,bleu,azul,azul,蓝色,파란색
+黄色,きいろ,kiiro,yellow,describing,jaune,amarillo,amarelo,黄色,노란색
+おじさん,おじさん,ojisan,uncle,people_family,oncle,tío,tio,叔叔,삼촌
+おばさん,おばさん,obasan,aunt,people_family,tante,tía,tia,阿姨,"이모, 고모"
+洋服,ようふく,yōfuku,clothes (Western-style),shopping_money,vêtements (occidentaux),ropa (occidental),roupa (ocidental),西式服装,서양식 옷
+夕飯,ゆうはん,yūhan,dinner,food_dining,dîner,cena,jantar,晚饭,저녁밥
+ゆうべ,ゆうべ,yūbe,last night,time_calendar,hier soir,anoche,ontem à noite,昨晚,어젯밤
+生徒,せいと,seito,pupil,school_study,élève,alumno,aluno,（中小学）学生,학생
+自動車,じどうしゃ,jidōsha,car,travel_transport,voiture,automóvil,carro,汽车,자동차
+紅茶,こうちゃ,kōcha,black tea,food_dining,thé noir,té negro,chá preto,红茶,홍차
+家庭,かてい,katei,"home, household",people_family,foyer,hogar,lar,家庭,가정
+曇る,くもる,kumoru,to cloud over,weather_nature,se couvrir (ciel),nublarse,ficar nublado,变阴,흐려지다
+差す,さす,sasu,to put up (an umbrella),weather_nature,ouvrir (un parapluie),abrir (un paraguas),abrir (o guarda-chuva),打（伞）,(우산을) 쓰다
+ボールペン,ボールペン,bōrupen,ballpoint pen,school_study,stylo à bille,bolígrafo,caneta esferográfica,圆珠笔,볼펜
+上着,うわぎ,uwagi,jacket,shopping_money,veste,chaqueta,jaqueta,外套,겉옷
+二十歳,はたち,hatachi,twenty years old,numbers_amounts,vingt ans,veinte años,vinte anos,二十岁,스무 살
+零,れい,rei,zero,numbers_amounts,zéro,cero,zero,零,영
+だんだん,だんだん,dandan,gradually,core_grammar,peu à peu,poco a poco,aos poucos,渐渐,점점
+立派,りっぱ,rippa,splendid,describing,magnifique,espléndido,esplêndido,出色，气派,훌륭하다
+丸い,まるい,marui,round,describing,rond,redondo,redondo,圆,둥글다
+大勢,おおぜい,ōzei,many people,numbers_amounts,beaucoup de monde,mucha gente,muita gente,很多人,많은 사람
+玄関,げんかん,genkan,entrance (of a house),home_daily,entrée (d'une maison),entrada (de la casa),entrada (da casa),玄关,현관
+警官,けいかん,keikan,police officer,law_safety,policier,policía,policial,警察,경찰관
+並べる,ならべる,naraberu,"to line up, to set out",everyday_actions,"aligner, disposer","poner en fila, colocar","enfileirar, arrumar",摆放，排列,"나란히 놓다, 늘어놓다"
+貼る,はる,haru,to stick (on),everyday_actions,coller,pegar,colar,贴,붙이다
+はがき,はがき,hagaki,postcard,city_places,carte postale,postal,cartão-postal,明信片,엽서
+封筒,ふうとう,fūtō,envelope,city_places,enveloppe,sobre,envelope,信封,봉투
+ポスト,ポスト,posuto,mailbox,city_places,boîte aux lettres,buzón,caixa de correio,邮筒,우체통
+カップ,カップ,kappu,cup,food_dining,tasse,taza,xícara,杯子,컵
+ぬるい,ぬるい,nurui,lukewarm,describing,tiède,tibio,morno,不冷不热,미지근하다
+セーター,セーター,sētā,sweater,shopping_money,pull,suéter,suéter,毛衣,스웨터
+村,むら,mura,village,city_places,village,pueblo,vilarejo,村子,마을
+大使館,たいしかん,taishikan,embassy,travel_transport,ambassade,embajada,embaixada,大使馆,대사관
+八百屋,やおや,yaoya,greengrocer,shopping_money,marchand de légumes,verdulería,quitanda,蔬菜店,채소 가게
+背,せい,sei,height (of a person),health_body,taille (d'une personne),estatura,altura (de uma pessoa),个子,키
+おととし,おととし,ototoshi,the year before last,time_calendar,il y a deux ans,el año antepasado,ano retrasado,前年,재작년
+再来年,さらいねん,sarainen,the year after next,time_calendar,dans deux ans,dentro de dos años,daqui a dois anos,后年,내후년
+ひと月,ひとつき,hitotsuki,one month,time_calendar,un mois,un mes,um mês,一个月,한 달
+締める,しめる,shimeru,to tie; to fasten,home_daily,nouer; attacher,anudar; abrochar,dar nó; apertar,系; 系紧,매다; 조이다
+ネクタイ,ネクタイ,nekutai,necktie,shopping_money,cravate,corbata,gravata,领带,넥타이
+文章,ぶんしょう,bunshō,text (piece of writing),school_study,texte,texto,texto,文章,글
+コート,コート,kōto,coat,shopping_money,manteau,abrigo,casaco,大衣,코트
+茶碗,ちゃわん,chawan,rice bowl,food_dining,bol à riz,tazón de arroz,tigela de arroz,饭碗,밥그릇
+廊下,ろうか,rōka,hallway,home_daily,couloir,pasillo,corredor,走廊,복도
+本棚,ほんだな,hondana,bookshelf,home_daily,étagère à livres,estantería,estante,书架,책장
+鳴く,なく,naku,"to cry, sing (animals)",weather_nature,"crier, chanter (animaux)","cantar, chillar (animales)","cantar, piar (animais)",叫（动物）,울다 (동물)
+池,いけ,ike,pond,weather_nature,étang,estanque,lagoa,池塘,연못
+ハンカチ,ハンカチ,hankachi,handkerchief,shopping_money,mouchoir (en tissu),pañuelo,lenço,手帕,손수건
+戸,と,to,door (Japanese-style),home_daily,porte (japonaise),puerta (japonesa),porta (japonesa),门（日式）,문 (일본식)
+バター,バター,batā,butter,food_dining,beurre,mantequilla,manteiga,黄油,버터
+ギター,ギター,gitā,guitar,leisure_sports,guitare,guitarra,violão,吉他,기타
+ワイシャツ,ワイシャツ,waishatsu,dress shirt,shopping_money,chemise (de costume),camisa de vestir,camisa social,正装衬衫,와이셔츠
+背広,せびろ,sebiro,(men's) suit,shopping_money,costume (d'homme),traje (de hombre),terno,西装,양복
+門,もん,mon,gate,city_places,portail,portón,portão,大门,대문
+ボタン,ボタン,botan,button,home_daily,bouton,botón,botão,纽扣,단추
+ポケット,ポケット,poketto,pocket,shopping_money,poche,bolsillo,bolso,口袋,주머니
+厚い,あつい,atsui,thick (flat things),describing,épais (objets plats),grueso (objetos planos),grosso (objetos planos),厚,두껍다
+～がる,がる,-garu,(suffix: to show signs of a feeling),core_grammar,(suffixe : montrer un ressenti),(sufijo: mostrar un sentimiento),(sufixo: demonstrar um sentimento),（表示他人感受的后缀）,(남의 감정을 나타내는 접미사)
+飴,あめ,ame,candy,food_dining,bonbon,caramelo,bala,糖果,사탕
+グラム,グラム,guramu,gram,numbers_amounts,gramme,gramo,grama,克,그램
+コピーする,コピーする,kopī suru,to copy,work_office,photocopier,fotocopiar,tirar cópia,复印,복사하다
+縦,たて,tate,vertical (direction),describing,sens vertical,vertical,vertical,竖,세로
+せっけん,せっけん,sekken,soap,home_daily,savon,jabón,sabonete,肥皂,비누
+ストーブ,ストーブ,sutōbu,heater,home_daily,chauffage (appareil),calefactor,aquecedor,取暖器,난로
+ラジオ,ラジオ,rajio,radio,media_tech,radio,radio,rádio,收音机,라디오
+花瓶,かびん,kabin,vase,home_daily,vase,florero,vaso (de flores),花瓶,꽃병
+たばこ,たばこ,tabako,cigarette,health_body,cigarette,cigarrillo,cigarro,香烟,담배
+灰皿,はいざら,haizara,ashtray,home_daily,cendrier,cenicero,cinzeiro,烟灰缸,재떨이
+マッチ,マッチ,matchi,match (for fire),home_daily,allumette,fósforo,fósforo,火柴,성냥
+テープ,テープ,tēpu,tape (cassette),media_tech,cassette,casete,fita (cassete),磁带,테이프
+レコード,レコード,rekōdo,record (vinyl),media_tech,disque (vinyle),disco (de vinilo),disco (de vinil),唱片,레코드
+万年筆,まんねんひつ,mannenhitsu,fountain pen,school_study,stylo-plume,pluma estilográfica,caneta-tinteiro,钢笔,만년필
+フィルム,フィルム,firumu,film (for a camera),media_tech,pellicule,rollo (de fotos),filme (fotográfico),胶卷,필름
+テープレコーダー,テープレコーダー,tēpurekōdā,tape recorder,media_tech,magnétophone,grabadora,gravador (de fita),录音机,녹음기
+ラジカセ,ラジカセ,rajikase,boombox,media_tech,radiocassette,radiocasete,rádio gravador,收录机,카세트 라디오

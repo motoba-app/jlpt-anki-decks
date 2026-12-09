@@ -1,0 +1,102 @@
+JLPT Anki decks by Motoba
+Copyright (c) 2026 Motoba (https://motoba.app)
+
+This repository and the Anki decks (.apkg files) published in its Releases
+contain different kinds of material. They are not all under the same terms.
+
+
+1. Text and illustrations: CC BY-NC-SA 4.0
+------------------------------------------
+
+The following material is licensed under the Creative Commons
+Attribution-NonCommercial-ShareAlike 4.0 International License
+(CC BY-NC-SA 4.0):
+
+  - the words, readings, furigana, rōmaji, meanings, themes, example
+    sentences and translations, the kanji meanings and the choice of example
+    words, in the decks and in the lists (lists/*.csv);
+  - the illustrations in the decks;
+  - the card templates and their styling (HTML and CSS of the note type).
+
+In short, you may share and adapt this material for non-commercial purposes,
+as long as you give credit to Motoba, indicate if you made changes, and
+share your adaptations under the same license. This summary does not replace
+the license. The full legal text is in LICENSE-CC-BY-NC-SA-4.0.txt and at
+https://creativecommons.org/licenses/by-nc-sa/4.0/legalcode
+
+Suggested credit:
+  JLPT Anki decks by Motoba (https://motoba.app), CC BY-NC-SA 4.0
+
+The illustrations were made with the help of an AI image model
+(Microsoft MAI-Image).
+
+
+2. Audio: not under Creative Commons
+------------------------------------
+
+The audio files in the decks (the MP3 recordings of the words and of the
+example sentences) were generated with ElevenLabs. They are NOT covered by
+the Creative Commons license above, or by any other open license.
+
+You may use the audio only to study with the deck, for your own personal,
+non-commercial use.
+
+You may not:
+
+  - extract the audio files, or distribute them separately from the deck;
+  - reuse the audio in any other work, product or service;
+  - use the audio, in whole or in part, to train, fine-tune or evaluate any
+    artificial intelligence or machine learning model, or include it in any
+    dataset.
+
+You may keep the audio in an adapted version of the deck (for example with
+edited meanings or extra fields), as long as the audio files stay inside the
+deck, unchanged, and under these same terms.
+
+These terms stay with the audio wherever the deck goes. If you pass the deck
+on, the person who receives it is bound by the same terms, and you may not
+offer the audio under any terms that are more permissive than these.
+
+All rights in the audio not expressly granted here are reserved.
+
+
+3. Stroke order drawings: KanjiVG, CC BY-SA 3.0
+-----------------------------------------------
+
+The stroke order drawings of the kanji cards (the _kvg-*.svg files in the
+decks) come from KanjiVG, Copyright (C) Ulrich Apel
+(https://kanjivg.tagaini.net). They are licensed under the Creative Commons
+Attribution-ShareAlike 3.0 Unported License (CC BY-SA 3.0,
+https://creativecommons.org/licenses/by-sa/3.0/). The files are included
+unmodified. They keep their own license and are NOT covered by the
+non-commercial license in section 1.
+
+
+4. The JLPT word list and other sources
+---------------------------------------
+
+There has been no official JLPT word list since 2010. The selection of words
+is based on Jonathan Waller's JLPT lists (https://www.tanos.co.uk/jlpt/),
+licensed under CC BY, taken from open-anki-jlpt-decks
+(https://github.com/jamsinclair/open-anki-jlpt-decks, MIT) and cleaned up:
+duplicates merged, everyday spelling, nothing added.
+
+The pitch accent offered as an option on motoba.app comes from UniDic,
+Copyright (C) National Institute for Japanese Language and Linguistics,
+under the BSD license. It is not in the default decks.
+
+This project is not affiliated with the organisers of the JLPT (the Japan
+Foundation and JEES).
+
+
+5. Font
+-------
+
+The card template loads the Instrument Sans font (embedded in the decks as
+_motoba-sans.woff2), Copyright 2022 The Instrument Sans Project Authors,
+licensed under the SIL Open Font License, Version 1.1. See
+LICENSE-OFL-InstrumentSans.txt (also attached to each release). The decks
+carry the same notice in a comment at the top of the card styling.
+
+
+Questions about these terms: support@motoba.app

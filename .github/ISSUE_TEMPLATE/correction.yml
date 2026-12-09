@@ -1,0 +1,85 @@
+name: Correction
+description: Report a wrong word, reading, meaning, translation, sentence, audio, illustration or kanji.
+title: "[Correction] "
+labels: ["correction"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for helping fix the decks. One word or kanji per issue makes fixes easier to track.
+  - type: dropdown
+    id: level
+    attributes:
+      label: Level
+      options:
+        - JLPT N5
+    validations:
+      required: true
+  - type: input
+    id: word
+    attributes:
+      label: Word or kanji
+      description: As it appears on the card.
+      placeholder: 食べる
+    validations:
+      required: true
+  - type: dropdown
+    id: field
+    attributes:
+      label: Field
+      options:
+        - Word (spelling)
+        - Reading or furigana
+        - Rōmaji
+        - Meaning
+        - ます form or (な)
+        - Example sentence
+        - Sentence furigana
+        - Sentence translation
+        - Theme
+        - Word audio
+        - Sentence audio
+        - Illustration
+        - Kanji meaning
+        - Kanji readings (on / kun)
+        - Kanji example words
+        - Stroke order
+        - Other
+    validations:
+      required: true
+  - type: dropdown
+    id: language
+    attributes:
+      label: Language of the meaning or translation
+      description: Only if the field is a meaning or a sentence translation.
+      options:
+        - Not applicable
+        - English
+        - French
+        - Spanish
+        - Portuguese
+        - Chinese
+        - Korean
+    validations:
+      required: false
+  - type: textarea
+    id: current
+    attributes:
+      label: Current value
+      description: What the card says now.
+    validations:
+      required: true
+  - type: textarea
+    id: proposed
+    attributes:
+      label: Proposed value
+      description: What it should say.
+    validations:
+      required: true
+  - type: textarea
+    id: source
+    attributes:
+      label: Source
+      description: A dictionary, a textbook, a link, or "native speaker". Optional, but it helps.
+    validations:
+      required: false
