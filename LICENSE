@@ -13,8 +13,8 @@ Attribution-NonCommercial-ShareAlike 4.0 International License
 (CC BY-NC-SA 4.0):
 
   - the words, readings, furigana, rōmaji, meanings, themes, example
-    sentences and translations, the kanji meanings and the choice of example
-    words, in the decks and in the lists (lists/*.csv);
+    sentences and translations, the kanji meanings, the choice of example
+    words and their meanings, in the decks and in the lists (lists/*.csv);
   - the illustrations in the decks;
   - the card templates and their styling (HTML and CSS of the note type).
 

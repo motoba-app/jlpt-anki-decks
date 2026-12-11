@@ -8,6 +8,15 @@ Every note keeps the same ID (GUID) from one version to the next, and the note t
 
 This also works between variants: a deck customized on motoba.app shares the same IDs as the files here.
 
+## JLPT N4 kanji 1.0.0 and N3 kanji 1.0.0 (2026-12-11)
+
+First release of the kanji-only decks for N4 (166 kanji) and N3 (367 kanji), the kanji new at each level in Jonathan Waller's lists. Each card has the KanjiVG stroke order, the meaning, the on and kun readings, and two or three example words with furigana and their meaning, in English, French, Spanish, Portuguese, Chinese and Korean. No word deck yet for these levels.
+
+## JLPT N5 1.1.0 (2026-12-11)
+
+- Added the kanji 分 (minute; part), missing from all of Waller's lists: the N5 now has 80 kanji. Its card comes right after 分かる.
+- With the "kana beyond N5" option on motoba.app, 分かる, ～分 and 半分 now keep their kanji.
+
 ## JLPT N5 1.0.0 (2026-12-09)
 
 First release. 714 words based on Jonathan Waller's N5 list, cleaned up: furigana, rōmaji, meanings and sentence translations in English, French, Spanish, Portuguese, Chinese and Korean, word and sentence audio, one example sentence per word written only with N5 words, 518 illustrations. 79 kanji with KanjiVG stroke order, on and kun readings and example words, in the vocabulary deck or as a kanji-only deck.
