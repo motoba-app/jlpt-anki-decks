@@ -24,6 +24,7 @@ kanji,on,kun,meaning_en,example_words,meaning_fr,meaning_es,meaning_pt,meaning_z
 現,ゲン,あらわ(れる)、あらわ(す),present; appear,現在、現金、現れる,actuel; apparaître,actual; aparecer,atual; aparecer,现在; 出现,지금; 나타나다
 調,チョウ,しら(べる),investigate; tone,調べる、調子、強調,examiner; ton,investigar; tono,investigar; tom,调查; 调子,조사하다; 가락
 化,カ、ケ,ば(ける),change; transform,文化、変化、お化け,changer; transformer,cambiar; transformar,mudar; transformar,变化; 转化,변하다; 바뀌다
+的,テキ,まと,target; -ic,目的、具体的、的,cible; -ique,blanco; -ico,alvo; -ico,靶子; …的,과녁; ~적
 当,トウ,あ(たる)、あ(てる),hit; appropriate,本当、当然、当たる,toucher; convenable,acertar; adecuado,acertar; adequado,命中; 恰当,맞다; 마땅하다
 約,ヤク,,promise; approximately,約束、予約、約,promesse; environ,promesa; aproximadamente,promessa; aproximadamente,约定; 大约,약속; 대략
 首,シュ,くび,neck; head,首、首都、首相,cou; tête,cuello; cabeza,pescoço; cabeça,脖子; 首领,목; 우두머리
@@ -31,6 +32,7 @@ kanji,on,kun,meaning_en,example_words,meaning_fr,meaning_es,meaning_pt,meaning_z
 性,セイ、ショウ,,nature; sex,女性、男性、性格,nature; sexe,naturaleza; sexo,natureza; sexo,性质; 性别,성질; 성별
 要,ヨウ,い(る),need; essential,必要、重要、要る,besoin; essentiel,necesidad; esencial,necessidade; essencial,需要; 重要,필요; 요점
 制,セイ,,system; restrict,制度、制限,système; limiter,sistema; limitar,sistema; limitar,制度; 限制,제도; 억제
+無,ム、ブ,な(い),nothing; without,無料、無事、無い,rien; sans,nada; sin,nada; sem,无; 没有,없다; 무
 治,ジ、チ,なお(る)、なお(す)、おさ(める),cure; govern,治る、政治、治める,guérir; gouverner,curar; gobernar,curar; governar,治疗; 治理,낫다; 다스리다
 務,ム,つと(める),duty; work,事務所、公務員、務め,devoir; fonction,deber; función,dever; função,职务; 事务,임무; 업무
 成,セイ,な(る),become; achieve,成長、完成、賛成,devenir; accomplir,llegar a ser; lograr,tornar-se; realizar,成为; 完成,되다; 이루다
@@ -66,6 +68,7 @@ kanji,on,kun,meaning_en,example_words,meaning_fr,meaning_es,meaning_pt,meaning_z
 際,サイ,,occasion; edge,国際、実際、交際,occasion; bord,ocasión; borde,ocasião; limite,时候; 边际,때; 가장자리
 勝,ショウ,か(つ),win,勝つ、優勝、勝ち,gagner,ganar,vencer,胜; 赢,이기다
 面,メン,おも,face; surface,面白い、面倒、場面,visage; surface,cara; superficie,rosto; superfície,脸; 表面,얼굴; 면
+身,シン,み,body; oneself,身、出身、中身,corps; soi-même,cuerpo; uno mismo,corpo; si mesmo,身体; 自身,몸; 자신
 告,コク,つ(げる),announce; inform,広告、報告、告げる,annoncer; informer,anunciar; informar,anunciar; informar,告诉; 宣布,알리다
 反,ハン,そ(る),against; opposite,反対、違反、反る,contre; opposé,contra; opuesto,contra; oposto,反; 相反,반대; 거스르다
 判,ハン、バン,,judge; seal,判断、評判、判,juger; sceau,juzgar; sello,julgar; carimbo,判断; 印章,판단하다; 도장
@@ -105,6 +108,7 @@ kanji,on,kun,meaning_en,example_words,meaning_fr,meaning_es,meaning_pt,meaning_z
 争,ソウ,あらそ(う),conflict; compete,戦争、争う、論争,conflit; rivaliser,conflicto; competir,conflito; competir,争夺; 斗争,다투다
 談,ダン,,talk,相談、冗談,conversation,conversación,conversa,谈话,이야기
 能,ノウ,,ability,能力、機能、才能,capacité,capacidad,capacidade,能力,능력
+可,カ,,possible; approve,可能、許可、不可欠,possible; approuver,posible; aprobar,possível; aprovar,可以; 许可,가능하다; 허락하다
 位,イ,くらい,rank; position,位置、単位、位,rang; position,rango; posición,posição; classificação,地位; 位置,지위; 위치
 置,チ,お(く),put; place,置く、位置、装置,poser; placer,poner; colocar,pôr; colocar,放置,두다; 놓다
 流,リュウ,なが(れる)、なが(す),flow,流れる、流行、流す,couler; courant,fluir; corriente,fluir; corrente,流,흐르다
@@ -236,6 +240,7 @@ kanji,on,kun,meaning_en,example_words,meaning_fr,meaning_es,meaning_pt,meaning_z
 愛,アイ,,love,愛する、愛情,amour,amor,amor,爱,사랑
 富,フ,とみ、と(む),wealth; rich,豊富、富,richesse; riche,riqueza; rico,riqueza; rico,财富; 富有,부; 풍부하다
 彼,,かれ、かの,he; she,彼、彼女,il; elle,él; ella,ele; ela,他; 她,그; 그녀
+誰,,だれ,who,誰、誰か,qui,quién,quem,谁,누구
 未,ミ,,not yet,未来、未満,pas encore,todavía no,ainda não,尚未,아직 아님
 舞,ブ,ま(う)、まい,dance,お見舞い、舞台,danser,bailar,dançar,舞; 跳舞,춤추다
 亡,ボウ,な(くなる)、な(くす),die; deceased,亡くなる、死亡,mourir; défunt,morir; difunto,morrer; falecido,死亡; 去世,죽다; 고인
@@ -280,6 +285,7 @@ kanji,on,kun,meaning_en,example_words,meaning_fr,meaning_es,meaning_pt,meaning_z
 曲,キョク,ま(がる)、ま(げる),bend; tune,曲がる、作曲,courber; morceau,doblar; canción,curvar; música,弯曲; 曲子,굽다; 곡
 払,,はら(う),pay,払う、支払う,payer,pagar,pagar,付钱; 支付,지불하다
 庭,テイ,にわ,garden; yard,庭、家庭,jardin; cour,jardín; patio,jardim; quintal,院子; 庭院,정원; 마당
+畑,,はたけ、はた,field (dry),畑、花畑、田畑,champ,campo de cultivo,plantação; roça,旱田,밭
 徒,ト,,pupil; on foot,生徒、徒歩,élève; à pied,alumno; a pie,aluno; a pé,学生; 徒步,학생; 도보
 勤,キン,つと(める),work; serve,勤める、通勤,travailler (pour),trabajar,trabalhar,工作; 上班,근무하다
 遅,チ,おそ(い)、おく(れる),late; slow,遅い、遅れる、遅刻,en retard; lent,tarde; lento,atrasado; lento,迟; 慢,늦다; 느리다
@@ -340,6 +346,7 @@ kanji,on,kun,meaning_en,example_words,meaning_fr,meaning_es,meaning_pt,meaning_z
 礼,レイ,,politeness; thanks,失礼、お礼,politesse; remerciement,cortesía; agradecimiento,cortesia; agradecimento,礼貌; 感谢,예의; 감사
 窓,ソウ,まど,window,窓、同窓会,fenêtre,ventana,janela,窗户,창문
 昔,,むかし,long ago; old times,昔、昔話,autrefois,antaño,antigamente,从前; 过去,옛날
+頃,,ころ,around (time); period,頃、この頃、手頃,vers (temps); époque,hacia (tiempo); época,por volta de; época,时候; 左右,무렵; 쯤
 貧,ヒン、ビン,まず(しい),poor; poverty,貧しい、貧乏、貧困,pauvre; pauvreté,pobre; pobreza,pobre; pobreza,贫穷,가난
 怒,ド,おこ(る)、いか(る),anger; get angry,怒る、怒り、怒鳴る,colère; se fâcher,enojo; enojarse,raiva; ficar bravo,生气; 愤怒,화; 화내다
 泳,エイ,およ(ぐ),swim,泳ぐ、水泳,nager,nadar,nadar,游泳,헤엄치다
